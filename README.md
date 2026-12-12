@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<!-- ░░░░░  §1 · HERO  ░░░░░ -->
+<!-- ░░░  §1 · HERO  ░░░ -->
 
 <img src="https://capsule-render.vercel.app/api?type=shark&color=0:000000,30:0D0221,60:160637,85:1E0A4E,100:2D1B69&height=170&section=header&reversal=false" width="100%" />
 
@@ -46,12 +46,12 @@
 
 </div>
 
-<!-- ① ANIMATED WAVE — neon purple, slow & tall — unique: neon type, speed=2, h=100 -->
-<img src="https://waveify.up.railway.app/api/wave/neon?color=%237C3AED&height=100&width=1200&amplitude=35&frequency=2&speed=2" width="100%" />
+<!-- ①  type=waving  h=90  dark→purple  forward — unique shape+color combo -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,40:2D1B69,70:5B21B6,100:7C3AED&height=90&section=footer" width="100%" />
 
 ---
 
-<!-- ░░░░░  §2 · ABOUT ME  ░░░░░ -->
+<!-- ░░░  §2 · ABOUT ME  ░░░ -->
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26"/> &nbsp;`whoami`
 
@@ -98,12 +98,12 @@
 
 </div>
 
-<!-- ② ANIMATED WAVE — gradient teal-to-purple, fast ripple — unique: gradient, speed=5, amplitude=20 -->
-<img src="https://waveify.up.railway.app/api/wave/gradient?color=%235B21B6&height=80&width=1200&amplitude=20&frequency=3&speed=5" width="100%" />
+<!-- ②  type=egg  h=100  purple→light  forward mountains — unique: egg forward tall -->
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:160637,20:2D1B69,45:4C1D95,70:7C3AED,100:A78BFA&height=100" width="100%" />
 
 ---
 
-<!-- ░░░░░  §3 · CURRENTLY HACKING ON  ░░░░░ -->
+<!-- ░░░  §3 · CURRENTLY HACKING ON  ░░░ -->
 
 ## 🔥 &nbsp;Currently Hacking On
 
@@ -158,12 +158,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ③ ANIMATED WAVE — classic wave, wide amplitude, violet — unique: plain /wave, amplitude=40, speed=3 -->
-<img src="https://waveify.up.railway.app/api/wave?color=%234C1D95&height=90&width=1200&amplitude=40&frequency=2&speed=3" width="100%" />
+<!-- ③  type=cylinder  h=90  light→dark  reversed — unique: cylinder shape reversed -->
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:A78BFA,33:7C3AED,66:4C1D95,100:1E0A4E&height=90&reversal=true" width="100%" />
 
 ---
 
-<!-- ░░░░░  §4 · TECH ARSENAL  ░░░░░ -->
+<!-- ░░░  §4 · TECH ARSENAL  ░░░ -->
 
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="26"/> &nbsp;Tech Arsenal
 
@@ -218,12 +218,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ④ ANIMATED WAVE — neon pink/violet, tight frequency — unique: neon, freq=4, h=70, speed=4 -->
-<img src="https://waveify.up.railway.app/api/wave/neon?color=%238B5CF6&height=70&width=1200&amplitude=18&frequency=4&speed=4" width="100%" />
+<!-- ④  type=rounded  h=110  void→bloom — unique: rounded arch tall -->
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0D0221,25:1E0A4E,55:3D2080,80:6D28D9,100:A78BFA&height=110" width="100%" />
 
 ---
 
-<!-- ░░░░░  §5 · SKILL PROFICIENCY  ░░░░░ -->
+<!-- ░░░  §5 · SKILL PROFICIENCY  ░░░ -->
 
 ## 🎯 &nbsp;Skill Proficiency
 
@@ -244,12 +244,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ⑤ ANIMATED WAVE — gradient deep indigo, very slow & tall — unique: gradient, speed=1, h=110, freq=1 -->
-<img src="https://waveify.up.railway.app/api/wave/gradient?color=%232D1B69&height=110&width=1200&amplitude=50&frequency=1&speed=1" width="100%" />
+<!-- ⑤  type=waving  h=100  reversal=true  purple→deep — unique: waving reversed taller -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,40:5B21B6,70:2D1B69,100:0D0221&height=100&section=footer&reversal=true" width="100%" />
 
 ---
 
-<!-- ░░░░░  §6 · GITHUB ANALYTICS  ░░░░░ -->
+<!-- ░░░  §6 · GITHUB ANALYTICS  ░░░ -->
 
 ## 📊 &nbsp;GitHub Analytics
 
@@ -265,12 +265,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ⑥ ANIMATED WAVE — neon bright lavender, medium — unique: neon, color=A78BFA, speed=3, freq=3 -->
-<img src="https://waveify.up.railway.app/api/wave/neon?color=%23A78BFA&height=85&width=1200&amplitude=28&frequency=3&speed=3" width="100%" />
+<!-- ⑥  type=egg  h=90  reversed  light→void — unique: egg reversed -->
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:A78BFA,25:7C3AED,55:4C1D95,80:1E0A4E,100:0D0221&height=90&reversal=true" width="100%" />
 
 ---
 
-<!-- ░░░░░  §7 · CONTRIBUTION ACTIVITY  ░░░░░ -->
+<!-- ░░░  §7 · CONTRIBUTION ACTIVITY  ░░░ -->
 
 ## 📈 &nbsp;Contribution Activity
 
@@ -290,12 +290,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ⑦ ANIMATED WAVE — plain wave, fast chaos, dark base — unique: /wave, speed=6, amplitude=45, freq=5 -->
-<img src="https://waveify.up.railway.app/api/wave?color=%231E0A4E&height=95&width=1200&amplitude=45&frequency=5&speed=6" width="100%" />
+<!-- ⑦  type=slice  h=80  deep diagonal — unique: slice shape different color -->
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0D0221,40:2D1B69,70:6D28D9,100:A78BFA&height=80" width="100%" />
 
 ---
 
-<!-- ░░░░░  §8 · SNAKE  ░░░░░ -->
+<!-- ░░░  §8 · SNAKE  ░░░ -->
 
 ## 🐍 &nbsp;Contribution Snake
 
@@ -309,12 +309,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ⑧ ANIMATED WAVE — gradient violet-to-indigo, reversed feel with low freq — unique: gradient, freq=1.5, h=90, speed=2 -->
-<img src="https://waveify.up.railway.app/api/wave/gradient?color=%236D28D9&height=90&width=1200&amplitude=35&frequency=2&speed=2" width="100%" />
+<!-- ⑧  type=soft  h=55  dark gradient — unique: soft slope subtle -->
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D0221,50:2D1B69,100:7C3AED&height=55" width="100%" />
 
 ---
 
-<!-- ░░░░░  §9 · MY JOURNEY  ░░░░░ -->
+<!-- ░░░  §9 · MY JOURNEY  ░░░ -->
 
 ## 🗺️ &nbsp;My Journey
 
@@ -350,12 +350,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ⑨ ANIMATED WAVE — neon deep blue-violet, choppy — unique: neon, freq=6, amplitude=15, speed=5 -->
-<img src="https://waveify.up.railway.app/api/wave/neon?color=%233D2080&height=75&width=1200&amplitude=15&frequency=6&speed=5" width="100%" />
+<!-- ⑨  type=cylinder  h=85  forward dark→bright — unique: cylinder forward different stops -->
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0D0221,25:1E0A4E,50:3D2080,75:6D28D9,100:A78BFA&height=85" width="100%" />
 
 ---
 
-<!-- ░░░░░  §10 · DOMAINS  ░░░░░ -->
+<!-- ░░░  §10 · DOMAINS  ░░░ -->
 
 ## 🚀 &nbsp;Domains of Expertise
 
@@ -410,12 +410,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ⑩ ANIMATED WAVE — gradient wide slow majestic — unique: gradient, amplitude=55, freq=1, speed=1, h=120 -->
-<img src="https://waveify.up.railway.app/api/wave/gradient?color=%235B21B6&height=120&width=1200&amplitude=55&frequency=1&speed=1" width="100%" />
+<!-- ⑩  type=waving  h=110  bright→deep  forward — unique: waving tall bright crest -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,30:7C3AED,60:4C1D95,100:0D0221&height=110&section=footer" width="100%" />
 
 ---
 
-<!-- ░░░░░  §11 · ROADMAP  ░░░░░ -->
+<!-- ░░░  §11 · ROADMAP  ░░░ -->
 
 ## 🎯 &nbsp;Current Focus & Roadmap
 
@@ -431,12 +431,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ⑪ ANIMATED WAVE — neon bright, medium freq, medium speed — unique: neon, freq=2.5, speed=4, h=80 -->
-<img src="https://waveify.up.railway.app/api/wave/neon?color=%237C3AED&height=80&width=1200&amplitude=30&frequency=3&speed=4" width="100%" />
+<!-- ⑪  type=egg  h=120  tall forward deep — unique: egg tallest version -->
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:0D0221,20:1E0A4E,45:3D2080,70:6D28D9,100:A78BFA&height=120" width="100%" />
 
 ---
 
-<!-- ░░░░░  §12 · DEVELOPER MINDSET  ░░░░░ -->
+<!-- ░░░  §12 · DEVELOPER MINDSET  ░░░ -->
 
 ## 💡 &nbsp;Developer Mindset
 
@@ -479,12 +479,12 @@ me.daily_loop()
 
 </div>
 
-<!-- ⑫ ANIMATED WAVE — plain wave, smooth medium — unique: /wave, amplitude=25, freq=2, speed=3, h=85 -->
-<img src="https://waveify.up.railway.app/api/wave?color=%236D28D9&height=85&width=1200&amplitude=25&frequency=2&speed=3" width="100%" />
+<!-- ⑫  type=slice  h=80  reversed diagonal — unique: slice reversed different color -->
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:C4B5FD,33:8B5CF6,66:5B21B6,100:0D0221&height=80&reversal=false" width="100%" />
 
 ---
 
-<!-- ░░░░░  §13 · QUICK FACTS  ░░░░░ -->
+<!-- ░░░  §13 · QUICK FACTS  ░░░ -->
 
 ## ⚡ &nbsp;Quick Facts
 
@@ -519,12 +519,12 @@ me.daily_loop()
 
 </div>
 
-<!-- ⑬ ANIMATED WAVE — gradient light lavender, airy — unique: gradient, color=C4B5FD, amplitude=20, freq=4, speed=3 -->
-<img src="https://waveify.up.railway.app/api/wave/gradient?color=%23C4B5FD&height=75&width=1200&amplitude=20&frequency=4&speed=3" width="100%" />
+<!-- ⑬  type=soft  h=65  reversed bright→void — unique: soft reversed -->
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:A78BFA,40:5B21B6,80:1E0A4E,100:000000&height=65&reversal=true" width="100%" />
 
 ---
 
-<!-- ░░░░░  §14 · LET'S COLLABORATE  ░░░░░ -->
+<!-- ░░░  §14 · LET'S COLLABORATE  ░░░ -->
 
 ## 🤝 &nbsp;Let's Collaborate
 
@@ -563,12 +563,12 @@ me.daily_loop()
 
 </div>
 
-<!-- ⑭ ANIMATED WAVE — neon fast closing wave, tight & electric — unique: neon, freq=5, speed=6, amplitude=22 -->
-<img src="https://waveify.up.railway.app/api/wave/neon?color=%234C1D95&height=80&width=1200&amplitude=22&frequency=5&speed=6" width="100%" />
+<!-- ⑭  type=rounded  h=100  reversed arch — unique: rounded reversed -->
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:A78BFA,25:7C3AED,55:4C1D95,80:1E0A4E,100:000000&height=100&reversal=true" width="100%" />
 
 ---
 
-<!-- ░░░░░  §15 · FOOTER  ░░░░░ -->
+<!-- ░░░  §15 · FOOTER  ░░░ -->
 
 <div align="center">
 
@@ -588,7 +588,7 @@ me.daily_loop()
 
 <br/>
 
-<img src="https://waveify.up.railway.app/api/wave?color=%230D0221&height=60&width=1200&amplitude=30&frequency=2&speed=2" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:0D0221,30:2D1B69,60:5B21B6,100:7C3AED&height=55" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:0D0221,70:160637,100:2D1B69&height=80&section=footer" width="100%" />
 
