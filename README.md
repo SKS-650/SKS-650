@@ -1,89 +1,78 @@
-<!-- ═══════════════════════════════════════════════════════════════════════
-     S H Y A M   K I S H O R   S A H  —  GitHub Profile README  — 2025
-     Ultra-Premium Edition · Dark Cyber-Violet Theme
-     ═══════════════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     ░░░  S H Y A M  K I S H O R  S A H  —  GitHub Profile README  ░░░
+     ░░░  Ultra-Premium Edition · Dark Cyber-Violet · 2025          ░░░
+     ═══════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<!-- ╔══════════════════════════════════════════════════╗
-     ║           HERO HEADER  —  shark type            ║
-     ╚══════════════════════════════════════════════════╝ -->
-<img src="https://capsule-render.vercel.app/api?type=shark&color=0:000000,25:0D0221,50:160637,75:1E0A4E,100:2D1B69&height=200&section=header&reversal=false" width="100%" />
+<!-- ┌─────────────────────────────────────────┐
+     │   HERO HEADER  ·  shark top bite        │
+     └─────────────────────────────────────────┘ -->
+<img src="https://capsule-render.vercel.app/api?type=shark&color=0:000000,25:0D0221,55:160637,80:1E0A4E,100:2D1B69&height=180&section=header&reversal=false" width="100%" />
 
-<!-- GLOWING NAME -->
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=0:7C3AED,100:A78BFA&height=110&text=Shyam%20Kishor%20Sah&fontSize=68&fontColor=FFFFFF&fontAlignY=65&desc=&animation=fadeIn" width="100%" />
+<!-- FLOATING NAME — transparent layer -->
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=0:7C3AED,100:A78BFA&height=120&text=Shyam%20Kishor%20Sah&fontSize=70&fontColor=FFFFFF&fontAlignY=68&animation=fadeIn" width="100%" />
 
-<!-- SUBTITLE SLICE DIVIDER -->
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:2D1B69,50:7C3AED,100:A78BFA&height=50&section=header&reversal=true" width="100%" />
+<!-- SLICE accent bar -->
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:2D1B69,50:7C3AED,100:A78BFA&height=45&reversal=true" width="100%" />
 
 <br/>
 
-<!-- ANIMATED TYPING SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=22&duration=2600&pause=800&color=A78BFA&background=00000000&center=true&vCenter=true&width=800&height=55&lines=Building+Intelligent+AI+Systems+%F0%9F%A4%96;Deep+Learning+%26+Computer+Vision+Engineer+%F0%9F%A7%A0;Full+Stack+%7C+Django+%7C+React+%7C+Node.js+%F0%9F%8C%90;LLMs+%2C+AI+Agents+%26+Transformers+%F0%9F%94%AD;From+Nepal+%F0%9F%87%B3%F0%9F%87%B5+%E2%80%94+Building+for+the+World+%F0%9F%9A%80;Open+Source+%7C+Research+%7C+Innovation+%F0%9F%94%AC" alt="Typing SVG" />
+<!-- ══ ANIMATED TYPING SVG ══ -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=22&duration=2500&pause=750&color=A78BFA&background=00000000&center=true&vCenter=true&width=820&height=52&lines=Building+Intelligent+AI+Systems+%F0%9F%A4%96;Deep+Learning+%26+Computer+Vision+Engineer+%F0%9F%A7%A0;Full+Stack+%7C+Django+%7C+React+%7C+Node.js+%F0%9F%8C%90;LLMs+%7C+AI+Agents+%26+Transformers+%F0%9F%94%AD;From+Nepal+%F0%9F%87%B3%F0%9F%87%B5+%E2%80%94+Building+for+the+World+%F0%9F%9A%80;Open+Source+%7C+Research+%7C+Innovation+%F0%9F%94%AC;AI+Research+Engineer+in+the+Making+%F0%9F%8E%AF" alt="Typing SVG" />
 
 <br/><br/>
 
-<!-- SOCIAL BADGES -->
-<a href="https://github.com/SKS-650" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-SKS--650-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0221" />
-</a>&nbsp;
-<a href="https://www.linkedin.com/in/shyam-kishor-sah-614605356/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0221" />
-</a>&nbsp;
-<a href="https://www.youtube.com/@shyamkishorsah789" target="_blank">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D0221" />
-</a>&nbsp;
-<a href="https://shyamkishorsah.com.np/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=0D0221" />
-</a>
+<!-- ══ SOCIAL LINKS ══ -->
+<a href="https://github.com/SKS-650"><img src="https://img.shields.io/badge/GitHub-SKS--650-A78BFA?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0221" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/shyam-kishor-sah-614605356/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0221" /></a>&nbsp;
+<a href="https://www.youtube.com/@shyamkishorsah789"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D0221" /></a>&nbsp;
+<a href="https://shyamkishorsah.com.np/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Now-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=0D0221" /></a>
 
 <br/><br/>
 
-<!-- LIVE STAT PILLS -->
+<!-- ══ LIVE STAT PILLS ══ -->
 <img src="https://komarev.com/ghpvc/?username=SKS-650&label=Profile+Views&color=7c3aed&style=for-the-badge&abbreviated=true" />&nbsp;
 <img src="https://img.shields.io/github/followers/SKS-650?label=Followers&style=for-the-badge&color=5b21b6&logo=github&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-%2300C853?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=0D0221" />&nbsp;
-<img src="https://img.shields.io/badge/Location-Nepal%20%F0%9F%87%B3%F0%9F%87%B5-A78BFA?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0D0221" />
+<img src="https://img.shields.io/badge/Nepal-%F0%9F%87%B3%F0%9F%87%B5%20NST%20UTC%2B5%3A45-A78BFA?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0D0221" />
 
 </div>
 
-<br/>
-
-<!-- SOFT DIVIDER -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D0221,100:2D1B69&height=18" width="100%" />
+<!-- ▓▓▓ SOFT TRANSITION DOWN ▓▓▓ -->
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D0221,100:160637&height=20" width="100%" />
 
 ---
 
-<!-- ═══════════════════════════  ABOUT ME  ═══════════════════════════ -->
+<!-- ═══════════════════════  ABOUT ME  ═══════════════════════ -->
 
-<img align="right" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="370" alt="Coder GIF" />
+<img align="right" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="360" alt="Coder GIF" />
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26"/> &nbsp;`whoami`
 
 ```python
 ╔══════════════════════════════════════════════╗
-║          SHYAM KISHOR SAH · 2025             ║
+║        SHYAM KISHOR SAH  ·  2025            ║
 ╠══════════════════════════════════════════════╣
-║  role       →  AI/ML Engineer                ║
-║               Full Stack Developer           ║
-║  degree     →  B.E. Computer Engineering     ║
-║  base       →  Nepal  🇳🇵                    ║
-║  website    →  shyamkishorsah.com.np         ║
+║  role    →  AI/ML Engineer                  ║
+║             Full Stack Developer             ║
+║  degree  →  B.E. Computer Engineering       ║
+║  base    →  Kathmandu, Nepal  🇳🇵           ║
+║  web     →  shyamkishorsah.com.np           ║
 ╠══════════════════════════════════════════════╣
-║  building   →  LLMs · Computer Vision       ║
-║               AI Agents · Smart Systems     ║
-║  learning   →  MLOps · Cloud · DevOps       ║
-║  goal       →  AI Research Engineer         ║
+║  now     →  YOLOv8 · LLMs · AI Agents      ║
+║  next    →  MLOps · Cloud · Research        ║
+║  goal    →  AI Research Engineer            ║
 ╠══════════════════════════════════════════════╣
-║  motto      →  Learn → Build → Innovate 🔁  ║
+║  motto   →  Learn → Build → Innovate  🔁   ║
 ╚══════════════════════════════════════════════╝
 ```
 
 <br/>
 
-- 🎓 **B.E. Computer Engineering** · research-first mindset
-- 🤖 Engineering **AI/ML systems** that solve real-world problems
-- 🌐 Crafting scalable apps — **Django · React · Node.js · FastAPI**
+- 🎓 **B.E. Computer Engineering** — research-first mindset
+- 🤖 Engineering **AI/ML systems** that solve real problems
+- 🌐 Crafting full-stack apps — **Django · React · Node.js · FastAPI**
 - 👁️ Deep into **YOLOv8, OpenCV, CNNs** — Computer Vision
 - 🧬 Fascinated by **LLMs, Transformers & Generative AI**
 - ☁️ Levelling up in **MLOps · Docker · AWS · CI/CD**
@@ -91,100 +80,176 @@
 
 <br clear="right"/>
 
-<!-- PULSE DIVIDER -->
+<!-- ▬▬▬ PURPLE PULSE DIVIDER ▬▬▬ -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
 
 ---
 
-<!-- ═══════════════════════════  TECH STACK  ═══════════════════════════ -->
+<!-- ═══════════════════════  CURRENTLY HACKING  ═══════════════════════ -->
+
+## 🔥 &nbsp;Currently Hacking On
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="220">
+
+**🤖 AI Agents**
+```
+LangChain · RAG Pipelines
+Vector DBs · Tool Use
+Autonomous Agent Loops
+```
+
+</td>
+<td align="center" width="220">
+
+**👁️ Computer Vision**
+```
+YOLOv8 Object Detection
+OpenCV · Pose Estimation
+Real-Time Video Analysis
+```
+
+</td>
+<td align="center" width="220">
+
+**🌐 Full Stack**
+```
+Django REST · React
+FastAPI · PostgreSQL
+Docker · AWS Deploy
+```
+
+</td>
+<td align="center" width="220">
+
+**🧬 LLM Research**
+```
+Fine-tuning Transformers
+Prompt Engineering
+HuggingFace Ecosystem
+```
+
+</td>
+</tr>
+</table>
+
+<!-- LIVE STATUS BADGES -->
+<br/>
+<img src="https://img.shields.io/badge/🔭_Exploring-RAG_%26_Vector_Databases-7C3AED?style=flat-square&labelColor=0D0221" />&nbsp;
+<img src="https://img.shields.io/badge/📖_Learning-MLOps_%26_AWS_Architecture-5B21B6?style=flat-square&labelColor=0D0221" />&nbsp;
+<img src="https://img.shields.io/badge/🛠️_Building-AI_Powered_Web_Apps-A78BFA?style=flat-square&labelColor=0D0221" />
+
+</div>
+
+<!-- ▬▬▬ DIVIDER ▬▬▬ -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
+
+---
+
+<!-- ═══════════════════════  TECH STACK  ═══════════════════════ -->
 
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="26"/> &nbsp;Tech Arsenal
 
 <div align="center">
 
 ### ◈ &nbsp;Languages
-
 <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,typescript&theme=dark&perline=6" />
 
 <br/>
 
 ### ◈ &nbsp;Frontend
-
 <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark&perline=6" />
 
 <br/>
 
 ### ◈ &nbsp;Backend & APIs
-
 <img src="https://skillicons.dev/icons?i=django,nodejs,express,flask,fastapi,graphql&theme=dark&perline=6" />
 
 <br/>
 
 ### ◈ &nbsp;AI · ML · Deep Learning
-
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,anaconda,jupyter&theme=dark&perline=6" />
-
-</div>
 
 <br/>
 
-<div align="center">
-
-<!-- ML LIBRARY BADGES — neat pill row -->
+<!-- ML LIBRARY BADGES -->
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/HuggingFace-FFD21F?style=flat-square&logo=huggingface&logoColor=black" />&nbsp;
-<img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logo=yolo&logoColor=black" />&nbsp;
+<img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logoColor=black" />&nbsp;
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/Seaborn-4EACD4?style=flat-square&logo=python&logoColor=white" />
 
-</div>
-
-<br/>
-
-<div align="center">
+<br/><br/>
 
 ### ◈ &nbsp;Databases
-
 <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,sqlite,redis&theme=dark&perline=5" />
 
 <br/>
 
 ### ◈ &nbsp;DevOps · Cloud · Tools
-
 <img src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,vscode,postman,figma&theme=dark&perline=8" />
 
 </div>
 
-<!-- RECT DIVIDER -->
+<!-- ▬▬▬ DIVIDER ▬▬▬ -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
+
+---
+
+<!-- ═══════════════════════  SKILL PROFICIENCY  ═══════════════════════ -->
+
+## 🎯 &nbsp;Skill Proficiency
+
+<div align="center">
+
+```
+  Python          ████████████████████░   92%
+  Machine Learning  ██████████████████░░   88%
+  Deep Learning   █████████████████░░░   85%
+  Computer Vision ████████████████░░░░   80%
+  Django / FastAPI  ███████████████░░░░░   78%
+  React / Next.js ██████████████░░░░░░   75%
+  C / C++         █████████████░░░░░░░   70%
+  Docker / DevOps ████████████░░░░░░░░   65%
+  AWS / Cloud     ██████████░░░░░░░░░░   58%
+  LLMs / Agents   █████████░░░░░░░░░░░   52%  ← Growing fast 🚀
+```
+
+</div>
+
+<!-- ▬▬▬ DIVIDER ▬▬▬ -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
 
 ---
 
-<!-- ═══════════════════════════  GITHUB ANALYTICS  ═══════════════════════════ -->
+<!-- ═══════════════════════  GITHUB ANALYTICS  ═══════════════════════ -->
 
 ## 📊 &nbsp;GitHub Analytics
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SKS-650&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&icon_color=7C3AED&text_color=CDD9E5&ring_color=7C3AED&count_private=true&include_all_commits=true" />
+<img height="182" src="https://github-readme-stats.vercel.app/api?username=SKS-650&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&icon_color=7C3AED&text_color=CDD9E5&ring_color=7C3AED&count_private=true&include_all_commits=true" />
 &nbsp;
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SKS-650&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&text_color=CDD9E5&langs_count=8" />
+<img height="182" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SKS-650&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&text_color=CDD9E5&langs_count=8" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=SKS-650&theme=tokyonight-duo&hide_border=true&background=0D0221&ring=A78BFA&fire=FF6B6B&currStreakLabel=A78BFA&sideLabels=CDD9E5&dates=8B92A5&border_radius=10&mode=weekly" width="650" />
+<img src="https://streak-stats.demolab.com?user=SKS-650&theme=tokyonight-duo&hide_border=true&background=0D0221&ring=A78BFA&fire=FF6B6B&currStreakLabel=A78BFA&sideLabels=CDD9E5&dates=8B92A5&border_radius=10" width="680" />
 
 </div>
 
-<!-- WAVING DIVIDER -->
+<!-- ▬▬▬ DIVIDER ▬▬▬ -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
 
 ---
 
-<!-- ═══════════════════════════  ACHIEVEMENTS  ═══════════════════════════ -->
+<!-- ═══════════════════════  ACHIEVEMENTS  ═══════════════════════ -->
 
 ## 🏆 &nbsp;Achievements & Highlights
 
@@ -196,52 +261,54 @@
 
 <br/><br/>
 
-<!-- ACHIEVEMENT BADGE WALL -->
-<img src="https://img.shields.io/badge/%F0%9F%A4%96%20AI%20%26%20ML%20Engineer-TensorFlow%20%7C%20PyTorch%20%7C%20YOLO%20%7C%20LLMs-7C3AED?style=for-the-badge&labelColor=0D0221" /><br/>
-<img src="https://img.shields.io/badge/%F0%9F%8C%90%20Full%20Stack%20Dev-Django%20%7C%20React%20%7C%20Node.js%20%7C%20FastAPI-5B21B6?style=for-the-badge&labelColor=0D0221" /><br/>
-<img src="https://img.shields.io/badge/%F0%9F%91%81%EF%B8%8F%20Computer%20Vision-YOLOv8%20%7C%20OpenCV%20%7C%20CNNs%20%7C%20Detection-A78BFA?style=for-the-badge&labelColor=0D0221" /><br/>
-<img src="https://img.shields.io/badge/%F0%9F%94%AC%20Open%20Source-Contributor%20%7C%20Researcher%20%7C%20Builder-6D28D9?style=for-the-badge&labelColor=0D0221" />
+<img src="https://img.shields.io/badge/%F0%9F%A4%96_AI_%26_ML_Engineer-TensorFlow_%7C_PyTorch_%7C_YOLO_%7C_LLMs-7C3AED?style=for-the-badge&labelColor=0D0221" /><br/>
+<img src="https://img.shields.io/badge/%F0%9F%8C%90_Full_Stack_Dev-Django_%7C_React_%7C_Node.js_%7C_FastAPI-5B21B6?style=for-the-badge&labelColor=0D0221" /><br/>
+<img src="https://img.shields.io/badge/%F0%9F%91%81%EF%B8%8F_Computer_Vision-YOLOv8_%7C_OpenCV_%7C_CNNs_%7C_Detection-A78BFA?style=for-the-badge&labelColor=0D0221" /><br/>
+<img src="https://img.shields.io/badge/%F0%9F%94%AC_Open_Source-Contributor_%7C_Researcher_%7C_Builder-6D28D9?style=for-the-badge&labelColor=0D0221" />
 
 </div>
 
+<!-- ▬▬▬ DIVIDER ▬▬▬ -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
+
 ---
 
-<!-- ═══════════════════════════  CONTRIBUTION ACTIVITY  ═══════════════════════════ -->
+<!-- ═══════════════════════  CONTRIBUTION ACTIVITY  ═══════════════════════ -->
 
 ## 📈 &nbsp;Contribution Activity
 
 <div align="center">
 
-<!-- ── ROW 1 · Dark animated line graph (pumbas600 — dark bg, fully themed) ── -->
+<!-- Animated dark-themed line graph — pumbas600 (fully themed, dark bg) -->
 <img src="https://github.pumbas.net/api/contributions/SKS-650?background=%230D0221&border=%237C3AED&area=%232D1B69&line=%23A78BFA&point=%23FFFFFF&area_opacity=0.4" alt="Contribution Graph" width="100%" />
 
 <br/><br/>
 
-<!-- ── ROW 2 · Streak + Stats side by side ── -->
+<!-- Streak + Stats side by side -->
 <img src="https://streak-stats.demolab.com?user=SKS-650&theme=tokyonight-duo&hide_border=true&background=0D0221&ring=A78BFA&fire=FF6B6B&currStreakLabel=A78BFA&sideLabels=CDD9E5&dates=8B92A5&border_radius=10" height="175" />
 &nbsp;
 <img src="https://github-readme-stats.vercel.app/api?username=SKS-650&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&icon_color=7C3AED&text_color=CDD9E5&ring_color=7C3AED&count_private=true&include_all_commits=true" height="175" />
 
 <br/><br/>
 
-<!-- ── ROW 3 · Profile summary detail card ── -->
+<!-- Profile summary detail card -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SKS-650&theme=tokyonight" width="100%" />
 
 <br/>
 
-<!-- ── ROW 4 · Three summary sub-cards ── -->
+<!-- Three sub-cards -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SKS-650&theme=tokyonight" height="165" />&nbsp;
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SKS-650&theme=tokyonight" height="165" />&nbsp;
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SKS-650&theme=tokyonight&utcOffset=5.75" height="165" />
 
 </div>
 
-<!-- RECT DIVIDER -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
+<!-- ▬▬▬ DIVIDER ▬▬▬ -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
 
 ---
 
-<!-- ═══════════════════════════  SNAKE  ═══════════════════════════ -->
+<!-- ═══════════════════════  CONTRIBUTION SNAKE  ═══════════════════════ -->
 
 ## 🐍 &nbsp;Contribution Snake
 
@@ -255,31 +322,56 @@
 
 </div>
 
+<!-- ▬▬▬ DIVIDER ▬▬▬ -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
+
 ---
 
-<!-- ═══════════════════════════  ROADMAP  ═══════════════════════════ -->
+<!-- ═══════════════════════  JOURNEY TIMELINE  ═══════════════════════ -->
 
-## 🎯 &nbsp;Current Focus & Roadmap
+## 🗺️ &nbsp;My Journey
 
 <div align="center">
 
 ```
-  ╔══════════════════════╦══════════════════════╦══════════════════════╗
-  ║   🔭  Exploring      ║   📖  Learning       ║   🛠️  Building       ║
-  ╠══════════════════════╬══════════════════════╬══════════════════════╣
-  ║  LLMs & AI Agents    ║  MLOps & Deployment  ║  AI-Powered Web Apps ║
-  ║  Computer Vision     ║  AWS Cloud Arch.     ║  Smart IoT Systems   ║
-  ║  Generative AI       ║  Data Engineering    ║  Open Source Tools   ║
-  ║  Transformers / NLP  ║  Kubernetes & CI/CD  ║  Research → Code     ║
-  ║  RAG & Vector DBs    ║  LangChain & Agents  ║  ML Model APIs       ║
-  ╚══════════════════════╩══════════════════════╩══════════════════════╝
+  2021 ──┬──────────────────────────────────────────────────────────
+         │  🎓  Started B.E. Computer Engineering
+         │  💻  Wrote first "Hello World" in C
+         │
+  2022 ──┼──────────────────────────────────────────────────────────
+         │  🐍  Fell in love with Python
+         │  🌐  Built first websites with HTML · CSS · Bootstrap
+         │  📊  Discovered Data Science & Machine Learning
+         │
+  2023 ──┼──────────────────────────────────────────────────────────
+         │  🤖  Deep dived into AI · TensorFlow · PyTorch
+         │  👁️  Explored Computer Vision & OpenCV
+         │  ⚙️  Built first Django & Node.js backends
+         │  🐙  Started contributing on GitHub
+         │
+  2024 ──┼──────────────────────────────────────────────────────────
+         │  🔭  YOLOv8 object detection projects
+         │  🧬  Explored LLMs · HuggingFace · Transformers
+         │  ☁️  Learned Docker · AWS · CI/CD pipelines
+         │  🌍  Launched personal portfolio website
+         │
+  2025 ──┼──────────────────────────────────────────────────────────
+         │  🚀  Building AI Agents with LangChain & RAG
+         │  📡  MLOps · Model Deployment · API Engineering
+         │  🔬  Pursuing AI Research Engineer path
+         │  ✨  Creating open-source AI tools & systems
+         │
+  → ─────┴──────────────────────────────────────────── [ ongoing ]
 ```
 
 </div>
 
+<!-- ▬▬▬ DIVIDER ▬▬▬ -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
+
 ---
 
-<!-- ═══════════════════════════  FEATURED DOMAINS  ═══════════════════════════ -->
+<!-- ═══════════════════════  DOMAINS OF EXPERTISE  ═══════════════════════ -->
 
 ## 🚀 &nbsp;Domains of Expertise
 
@@ -334,12 +426,37 @@
 
 </div>
 
-<!-- EGG DIVIDER -->
+<!-- ▬▬▬ DIVIDER ▬▬▬ -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
+
+---
+
+<!-- ═══════════════════════  ROADMAP  ═══════════════════════ -->
+
+## 🎯 &nbsp;Current Focus & Roadmap
+
+<div align="center">
+
+```
+  ╔══════════════════════╦══════════════════════╦══════════════════════╗
+  ║   🔭  Exploring      ║   📖  Learning       ║   🛠️  Building       ║
+  ╠══════════════════════╬══════════════════════╬══════════════════════╣
+  ║  LLMs & AI Agents    ║  MLOps & Deployment  ║  AI-Powered Web Apps ║
+  ║  Computer Vision     ║  AWS Cloud Arch.     ║  Smart IoT Systems   ║
+  ║  Generative AI       ║  Data Engineering    ║  Open Source Tools   ║
+  ║  Transformers / NLP  ║  Kubernetes & CI/CD  ║  Research → Code     ║
+  ║  RAG & Vector DBs    ║  LangChain & Agents  ║  ML Model APIs       ║
+  ╚══════════════════════╩══════════════════════╩══════════════════════╝
+```
+
+</div>
+
+<!-- ▬▬▬ DIVIDER ▬▬▬ -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
 
 ---
 
-<!-- ═══════════════════════════  PHILOSOPHY / CODE  ═══════════════════════════ -->
+<!-- ═══════════════════════  DEVELOPER MINDSET  ═══════════════════════ -->
 
 ## 💡 &nbsp;Developer Mindset
 
@@ -349,7 +466,7 @@
 #!/usr/bin/env python3
 # ╔══════════════════════════════════════════════════════════════╗
 # ║  Shyam Kishor Sah  ·  AI Engineer & Full Stack Developer    ║
-# ║  Nepal  🇳🇵  ·  2025  ·  github.com/SKS-650               ║
+# ║  Nepal 🇳🇵  ·  2025  ·  github.com/SKS-650                ║
 # ╚══════════════════════════════════════════════════════════════╝
 
 class Developer:
@@ -359,10 +476,10 @@ class Developer:
     fuel     = "Coffee + Late-night debugging ☕🌙"
 
     skills = {
-        "AI/ML"      : ["PyTorch", "TensorFlow", "YOLOv8", "LLMs"],
-        "Web"        : ["Django", "React", "Node.js", "FastAPI"],
-        "Vision"     : ["OpenCV", "CNNs", "Object Detection"],
-        "Cloud"      : ["Docker", "AWS", "MLOps", "CI/CD"],
+        "AI/ML"   : ["PyTorch", "TensorFlow", "YOLOv8", "LLMs", "RAG"],
+        "Web"     : ["Django", "React", "Node.js", "FastAPI", "Next.js"],
+        "Vision"  : ["OpenCV", "CNNs", "Object Detection", "Segmentation"],
+        "Cloud"   : ["Docker", "AWS", "MLOps", "CI/CD", "Linux"],
     }
 
     @staticmethod
@@ -388,9 +505,12 @@ me.daily_loop()
 
 </div>
 
+<!-- ▬▬▬ DIVIDER ▬▬▬ -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
+
 ---
 
-<!-- ═══════════════════════════  FUN FACTS  ═══════════════════════════ -->
+<!-- ═══════════════════════  QUICK FACTS  ═══════════════════════ -->
 
 ## ⚡ &nbsp;Quick Facts
 
@@ -401,25 +521,27 @@ me.daily_loop()
 | 🧠 | I think in algorithms and dream in Python |
 | 🌏 | From Nepal — building solutions for the world |
 | 🎯 | Mission: transform raw ideas into AI-powered realities |
-| 📸 | Documenting the journey on [YouTube @shyamkishorsah789](https://www.youtube.com/@shyamkishorsah789) |
-| 🔬 | Favourite paper: *Attention Is All You Need* — Vaswani et al. |
-| 🕹️ | Side quests: open source, hackathons, AI research |
+| 📸 | Documenting the journey → [YouTube @shyamkishorsah789](https://www.youtube.com/@shyamkishorsah789) |
+| 🔬 | Favourite paper: *Attention Is All You Need* — Vaswani et al. 2017 |
+| 🕹️ | Side quests: open source, hackathons, AI research competitions |
 | ☕ | Fuel: strong coffee + late-night debugging sessions |
-| 🏆 | Goal: become an AI Research Engineer & build systems that matter |
+| 🏆 | Goal: AI Research Engineer — build systems that actually matter |
+| 📖 | Currently reading: *Deep Learning* — Goodfellow, Bengio, Courville |
+| 🌐 | Languages spoken: Nepali 🇳🇵 · Hindi · English |
 
 </div>
 
-<!-- CYLINDER DIVIDER -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
+<!-- ▬▬▬ FINAL DIVIDER ▬▬▬ -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
 
 ---
 
-<!-- ═══════════════════════════  FOOTER  ═══════════════════════════ -->
+<!-- ═══════════════════════  FOOTER  ═══════════════════════ -->
 
 <div align="center">
 
-<!-- FOOTER WAVE — shark reversed -->
-<img src="https://capsule-render.vercel.app/api?type=shark&color=0:2D1B69,40:160637,70:0D0221,100:000000&height=100&section=footer&reversal=true" width="100%" />
+<!-- FOOTER TOP — shark reversed -->
+<img src="https://capsule-render.vercel.app/api?type=shark&color=0:2D1B69,40:160637,75:0D0221,100:000000&height=100&section=footer&reversal=true" width="100%" />
 
 <br/>
 
@@ -449,6 +571,7 @@ me.daily_loop()
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:0D0221,70:160637,100:2D1B69&height=80&section=footer" width="100%" />
+<!-- FOOTER BOTTOM WAVE -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:0D0221,70:160637,100:2D1B69&height=90&section=footer" width="100%" />
 
 </div>
