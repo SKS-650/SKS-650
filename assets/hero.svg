@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMid slice" width="1440" height="300">
+  <defs>
+    <style>
+      /* Background fill */
+      .bg { fill: #000000; }
+
+      /* Wave layer animations */
+      .wA { animation: waveA 8s ease-in-out infinite alternate; }
+      .wB { animation: waveB 11s ease-in-out infinite alternate-reverse; }
+      .wC { animation: waveC 6s ease-in-out infinite alternate; }
+
+      @keyframes waveA {
+        0%   { d: path("M0,220 C240,170 480,260 720,210 C960,160 1200,250 1440,220 L1440,300 L0,300 Z"); }
+        33%  { d: path("M0,200 C240,250 480,180 720,240 C960,280 1200,190 1440,210 L1440,300 L0,300 Z"); }
+        66%  { d: path("M0,240 C240,190 480,270 720,200 C960,150 1200,260 1440,230 L1440,300 L0,300 Z"); }
+        100% { d: path("M0,210 C240,260 480,190 720,250 C960,290 1200,200 1440,220 L1440,300 L0,300 Z"); }
+      }
+      @keyframes waveB {
+        0%   { d: path("M0,245 C360,210 720,270 1080,235 C1260,218 1440,255 1440,245 L1440,300 L0,300 Z"); }
+        50%  { d: path("M0,260 C360,235 720,255 1080,265 C1260,270 1440,245 1440,260 L1440,300 L0,300 Z"); }
+        100% { d: path("M0,235 C360,260 720,240 1080,255 C1260,265 1440,240 1440,235 L1440,300 L0,300 Z"); }
+      }
+      @keyframes waveC {
+        0%   { d: path("M0,265 C180,255 360,275 540,260 C720,248 900,270 1080,258 C1260,248 1440,268 1440,265 L1440,300 L0,300 Z"); }
+        100% { d: path("M0,258 C180,270 360,250 540,268 C720,275 900,255 1080,268 C1260,275 1440,255 1440,258 L1440,300 L0,300 Z"); }
+      }
+
+      /* Name text animations */
+      .name-text {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        font-size: 72px;
+        font-weight: 900;
+        letter-spacing: 2px;
+        fill: #FFFFFF;
+        animation: namePulse 4s ease-in-out infinite alternate;
+        filter: url(#glow);
+      }
+      .name-sub {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+        letter-spacing: 4px;
+        fill: #C4B5FD;
+        animation: subFade 4s ease-in-out infinite alternate-reverse;
+      }
+      @keyframes namePulse {
+        0%   { opacity: 0.9; }
+        50%  { opacity: 1.0; }
+        100% { opacity: 0.85; }
+      }
+      @keyframes subFade {
+        0%   { opacity: 0.6; letter-spacing: 4px; }
+        100% { opacity: 1.0; letter-spacing: 6px; }
+      }
+    </style>
+
+    <!-- Gradient for wave layers -->
+    <linearGradient id="gA" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#0D0221"/>
+      <stop offset="30%"  stop-color="#2D1B69"/>
+      <stop offset="60%"  stop-color="#5B21B6"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="gB" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#7C3AED" stop-opacity="0.65"/>
+      <stop offset="50%"  stop-color="#A78BFA" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="gC" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#A78BFA" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <!-- Gradient for name text -->
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#FFFFFF"/>
+      <stop offset="40%"  stop-color="#E9D5FF"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+
+    <!-- Glow filter for name -->
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Dark background -->
+  <rect class="bg" width="1440" height="300"/>
+
+  <!-- Subtle radial glow behind text -->
+  <ellipse cx="720" cy="130" rx="480" ry="100" fill="#2D1B69" opacity="0.25"/>
+
+  <!-- Name text centered -->
+  <text
+    x="720" y="130"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    class="name-text"
+    fill="url(#nameGrad)">Shyam Kishor Sah</text>
+
+  <!-- Subtitle -->
+  <text
+    x="720" y="185"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    class="name-sub">AI ENGINEER  ·  FULL STACK DEV  ·  NEPAL 🇳🇵</text>
+
+  <!-- Animated wave layers (over text at bottom) -->
+  <path class="wA" fill="url(#gA)"
+        d="M0,220 C240,170 480,260 720,210 C960,160 1200,250 1440,220 L1440,300 L0,300 Z"/>
+  <path class="wB" fill="url(#gB)"
+        d="M0,245 C360,210 720,270 1080,235 C1260,218 1440,255 1440,245 L1440,300 L0,300 Z"/>
+  <path class="wC" fill="url(#gC)"
+        d="M0,265 C180,255 360,275 540,260 C720,248 900,270 1080,258 C1260,248 1440,268 1440,265 L1440,300 L0,300 Z"/>
+</svg>

@@ -6,11 +6,7 @@
 <div align="center">
 
 <!-- ░░░  §1 · HERO  ░░░ -->
-<img src="https://capsule-render.vercel.app/api?type=shark&color=0:000000,30:0D0221,60:160637,85:1E0A4E,100:2D1B69&height=170&section=header&reversal=false" width="100%" />
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=0:7C3AED,100:A78BFA&height=130&text=Shyam%20Kishor%20Sah&fontSize=72&fontColor=FFFFFF&fontAlignY=70&animation=fadeIn" width="100%" />
-
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:2D1B69,33:5B21B6,66:7C3AED,100:A78BFA&height=50&reversal=true" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/hero.svg" width="100%" />
 
 <br/>
 
