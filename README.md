@@ -212,19 +212,25 @@
 
 <div align="center">
 
-<!-- ghchart — stable since 2015, purple accent -->
-<img src="https://ghchart.rshah.org/7C3AED/SKS-650" alt="Contribution Calendar" width="100%" />
+<!-- ── ROW 1 · Dark animated line graph (pumbas600 — dark bg, fully themed) ── -->
+<img src="https://github.pumbas.net/api/contributions/SKS-650?background=%230D0221&border=%237C3AED&area=%232D1B69&line=%23A78BFA&point=%23FFFFFF&area_opacity=0.4" alt="Contribution Graph" width="100%" />
 
 <br/><br/>
 
-<!-- Profile summary cards — tokyonight theme -->
+<!-- ── ROW 2 · Glassmorphism stats card (raghu24k — animated SVG dark UI) ── -->
+<img src="https://github-all-stats.vercel.app/api?username=SKS-650&v=1" alt="GitHub All Stats" width="80%" />
+
+<br/><br/>
+
+<!-- ── ROW 3 · Profile summary detail card ── -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SKS-650&theme=tokyonight" width="100%" />
 
 <br/>
 
+<!-- ── ROW 4 · Three summary sub-cards ── -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SKS-650&theme=tokyonight" height="165" />&nbsp;
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SKS-650&theme=tokyonight" height="165" />&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SKS-650&theme=tokyonight" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SKS-650&theme=tokyonight&utcOffset=5.75" height="165" />
 
 </div>
 
