@@ -288,44 +288,44 @@
 <table>
   <tr>
     <td align="center" width="185">
-      <img src="https://img.icons8.com/fluency/64/artificial-intelligence.png" /><br/><br/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="55" height="55" /><br/><br/>
       <b>Artificial Intelligence</b><br/>
       <sub>ML · DL · Neural Networks · LLMs</sub>
     </td>
     <td align="center" width="185">
-      <img src="https://img.icons8.com/fluency/64/camera.png" /><br/><br/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="55" height="55" /><br/><br/>
       <b>Computer Vision</b><br/>
       <sub>YOLO · OpenCV · CNNs · Detection</sub>
     </td>
     <td align="center" width="185">
-      <img src="https://img.icons8.com/fluency/64/web.png" /><br/><br/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="55" height="55" /><br/><br/>
       <b>Full Stack Dev</b><br/>
       <sub>React · Django · Node · APIs</sub>
     </td>
     <td align="center" width="185">
-      <img src="https://img.icons8.com/fluency/64/cloud-connection.png" /><br/><br/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="55" height="55" /><br/><br/>
       <b>Cloud & DevOps</b><br/>
       <sub>Docker · AWS · MLOps · CI/CD</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="185">
-      <img src="https://img.icons8.com/fluency/64/robot.png" /><br/><br/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="55" height="55" /><br/><br/>
       <b>AI Agents</b><br/>
       <sub>LangChain · RAG · Transformers</sub>
     </td>
     <td align="center" width="185">
-      <img src="https://img.icons8.com/fluency/64/data-configuration.png" /><br/><br/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="55" height="55" /><br/><br/>
       <b>Data Engineering</b><br/>
       <sub>Pandas · SQL · ETL · Analytics</sub>
     </td>
     <td align="center" width="185">
-      <img src="https://img.icons8.com/fluency/64/electronics.png" /><br/><br/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" width="55" height="55" /><br/><br/>
       <b>IoT & Embedded</b><br/>
       <sub>Smart Systems · Sensors · AI Edge</sub>
     </td>
     <td align="center" width="185">
-      <img src="https://img.icons8.com/fluency/64/open-source.png" /><br/><br/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="55" height="55" /><br/><br/>
       <b>Open Source</b><br/>
       <sub>Contributions · Research · Tools</sub>
     </td>
