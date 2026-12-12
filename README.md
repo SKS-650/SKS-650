@@ -165,46 +165,52 @@ HuggingFace Ecosystem
 
 <div align="center">
 
-**◈ Languages**
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,typescript&theme=dark&perline=6" />
+### ◈ &nbsp;Languages
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,typescript&theme=dark&perline=6" width="95%" />
 
 <br/><br/>
 
-**◈ Frontend**
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark&perline=6" />
+### ◈ &nbsp;Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark&perline=6" width="95%" />
 
 <br/><br/>
 
-**◈ Backend & APIs**
-<img src="https://skillicons.dev/icons?i=django,nodejs,express,flask,fastapi,graphql&theme=dark&perline=6" />
+### ◈ &nbsp;Backend & APIs
+
+<img src="https://skillicons.dev/icons?i=django,nodejs,express,flask,fastapi,graphql&theme=dark&perline=6" width="95%" />
 
 <br/><br/>
 
-**◈ AI · ML · Deep Learning**
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,anaconda,jupyter&theme=dark&perline=6" />
+### ◈ &nbsp;AI · ML · Deep Learning
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,anaconda,jupyter&theme=dark&perline=6" width="95%" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/HuggingFace-FFD21F?style=flat-square&logo=huggingface&logoColor=black" />&nbsp;
-<img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logoColor=black" />&nbsp;
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/Seaborn-4EACD4?style=flat-square&logo=python&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/Scipy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />&nbsp;
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />&nbsp;
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />&nbsp;
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />&nbsp;
+<img src="https://img.shields.io/badge/HuggingFace-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black" />&nbsp;
+<img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logoColor=black" />&nbsp;
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />&nbsp;
+<img src="https://img.shields.io/badge/Seaborn-4EACD4?style=for-the-badge&logo=python&logoColor=white" />&nbsp;
+<img src="https://img.shields.io/badge/Scipy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" />&nbsp;
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
 
 <br/><br/>
 
-**◈ Databases**
-<img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,sqlite,redis&theme=dark&perline=5" />
+### ◈ &nbsp;Databases
+
+<img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,sqlite,redis&theme=dark&perline=5" width="95%" />
 
 <br/><br/>
 
-**◈ DevOps · Cloud · Tools**
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,vscode,postman,figma&theme=dark&perline=8" />
+### ◈ &nbsp;DevOps · Cloud · Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,vscode,postman,figma&theme=dark&perline=8" width="95%" />
 
 </div>
 
