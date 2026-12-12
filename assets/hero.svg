@@ -28,18 +28,18 @@
       /* Name text animations */
       .name-text {
         font-family: 'Segoe UI', Arial, sans-serif;
-        font-size: 72px;
+        font-size: 110px;
         font-weight: 900;
-        letter-spacing: 2px;
+        letter-spacing: 0px;
         fill: #FFFFFF;
         animation: namePulse 4s ease-in-out infinite alternate;
         filter: url(#glow);
       }
       .name-sub {
         font-family: 'Segoe UI', Arial, sans-serif;
-        font-size: 20px;
+        font-size: 22px;
         font-weight: 400;
-        letter-spacing: 4px;
+        letter-spacing: 5px;
         fill: #C4B5FD;
         animation: subFade 4s ease-in-out infinite alternate-reverse;
       }
@@ -92,19 +92,21 @@
   <rect class="bg" width="1440" height="300"/>
 
   <!-- Subtle radial glow behind text -->
-  <ellipse cx="720" cy="130" rx="480" ry="100" fill="#2D1B69" opacity="0.25"/>
+  <ellipse cx="720" cy="140" rx="680" ry="110" fill="#2D1B69" opacity="0.20"/>
 
-  <!-- Name text centered -->
+  <!-- Name text — textLength forces it to 90% of 1440px = 1296px wide -->
   <text
-    x="720" y="130"
+    x="720" y="140"
     text-anchor="middle"
     dominant-baseline="middle"
+    textLength="1296"
+    lengthAdjust="spacingAndGlyphs"
     class="name-text"
     fill="url(#nameGrad)">Shyam Kishor Sah</text>
 
   <!-- Subtitle -->
   <text
-    x="720" y="185"
+    x="720" y="210"
     text-anchor="middle"
     dominant-baseline="middle"
     class="name-sub">AI ENGINEER  ·  FULL STACK DEV  ·  NEPAL 🇳🇵</text>
