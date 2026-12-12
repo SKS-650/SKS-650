@@ -1,24 +1,27 @@
-﻿<!-- ═══════════════════════════════════════════════════════════
-     SHYAM KISHOR SAH · GitHub Profile README · 2025
-     Ultra-Premium · Dark Cyber-Violet · Fully Animated
-     ═══════════════════════════════════════════════════════════ -->
+﻿<!-- ═══════════════════════════════════════════════════════════════
+     ░  S H Y A M   K I S H O R   S A H  ·  2025  ░
+     ░  Ultra-Premium · Dark Cyber-Violet · Fully Animated  ░
+     ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<!-- ░░  SECTION 1 — HERO HEADER  ░░ -->
-
-<img src="https://capsule-render.vercel.app/api?type=shark&color=0:000000,30:0D0221,60:160637,85:1E0A4E,100:2D1B69&height=160&section=header&reversal=false" width="100%" />
+<!-- ╔══════════════════════════════╗
+     ║   §1 · HERO  —  shark bite  ║
+     ╚══════════════════════════════╝ -->
+<img src="https://capsule-render.vercel.app/api?type=shark&color=0:000000,30:0D0221,60:160637,85:1E0A4E,100:2D1B69&height=170&section=header&reversal=false" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&color=0:7C3AED,100:A78BFA&height=130&text=Shyam%20Kishor%20Sah&fontSize=72&fontColor=FFFFFF&fontAlignY=70&animation=fadeIn" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:2D1B69,50:7C3AED,100:A78BFA&height=45&reversal=true" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:2D1B69,33:5B21B6,66:7C3AED,100:A78BFA&height=50&reversal=true" width="100%" />
 
 <br/>
 
+<!-- TYPING ANIMATION -->
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=22&duration=2500&pause=750&color=A78BFA&background=00000000&center=true&vCenter=true&width=820&height=52&lines=Building+Intelligent+AI+Systems+%F0%9F%A4%96;Deep+Learning+%26+Computer+Vision+Engineer+%F0%9F%A7%A0;Full+Stack+%7C+Django+%7C+React+%7C+Node.js+%F0%9F%8C%90;LLMs+%7C+AI+Agents+%26+Transformers+%F0%9F%94%AD;From+Nepal+%F0%9F%87%B3%F0%9F%87%B5+%E2%80%94+Building+for+the+World+%F0%9F%9A%80;AI+Research+Engineer+in+the+Making+%F0%9F%8E%AF" alt="Typing SVG" />
 
 <br/><br/>
 
+<!-- SOCIAL LINKS -->
 <a href="https://github.com/SKS-650"><img src="https://img.shields.io/badge/GitHub-SKS--650-A78BFA?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0221" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/shyam-kishor-sah-614605356/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0221" /></a>&nbsp;
 <a href="https://www.youtube.com/@shyamkishorsah789"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D0221" /></a>&nbsp;
@@ -26,6 +29,7 @@
 
 <br/><br/>
 
+<!-- LIVE STAT PILLS -->
 <img src="https://komarev.com/ghpvc/?username=SKS-650&label=Profile+Views&color=7c3aed&style=for-the-badge&abbreviated=true" />&nbsp;
 <img src="https://img.shields.io/github/followers/SKS-650?label=Followers&style=for-the-badge&color=5b21b6&logo=github&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-%2300C853?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=0D0221" />&nbsp;
@@ -33,6 +37,7 @@
 
 <br/><br/>
 
+<!-- TECH TICKER -->
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />&nbsp;
@@ -46,12 +51,14 @@
 
 </div>
 
-<!-- ▼ EGG DIVIDER 1 — dark→purple mountains sweeping right ▼ -->
-<img src="https://capsule-render.vercel.app/api?type=egg&color=0:000000,15:0D0221,35:160637,55:1E0A4E,75:2D1B69,100:7C3AED&height=80" width="100%" />
+<!-- ① SOFT — gentle slope, dark to mid-purple (unique: type=soft) -->
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D0221,50:2D1B69,100:7C3AED&height=50" width="100%" />
 
 ---
 
-<!-- ░░  SECTION 2 — ABOUT ME  ░░ -->
+<!-- ╔══════════════════════════════╗
+     ║   §2 · ABOUT ME             ║
+     ╚══════════════════════════════╝ -->
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26"/> &nbsp;`whoami`
 
@@ -98,12 +105,14 @@
 
 </div>
 
-<!-- ▼ WAVE DIVIDER 2 — purple wave flowing left ▼ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:5B21B6,100:2D1B69&height=80&section=footer&reversal=false" width="100%" />
+<!-- ② WAVING — classic smooth wave, purple crest (unique: waving + height=90) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,40:5B21B6,70:3D2080,100:160637&height=90&section=footer" width="100%" />
 
 ---
 
-<!-- ░░  SECTION 3 — CURRENTLY HACKING ON  ░░ -->
+<!-- ╔══════════════════════════════╗
+     ║   §3 · CURRENTLY HACKING    ║
+     ╚══════════════════════════════╝ -->
 
 ## 🔥 &nbsp;Currently Hacking On
 
@@ -158,12 +167,14 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ▼ EGG DIVIDER 3 — lighter peaks, reversed sweep ▼ -->
-<img src="https://capsule-render.vercel.app/api?type=egg&color=0:2D1B69,20:3D2080,45:5B21B6,70:7C3AED,100:A78BFA&height=80&reversal=true" width="100%" />
+<!-- ③ EGG — mountains rising left-to-right dark→light (unique: egg forward) -->
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:160637,20:2D1B69,45:4C1D95,70:7C3AED,100:A78BFA&height=90" width="100%" />
 
 ---
 
-<!-- ░░  SECTION 4 — TECH STACK  ░░ -->
+<!-- ╔══════════════════════════════╗
+     ║   §4 · TECH ARSENAL         ║
+     ╚══════════════════════════════╝ -->
 
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="26"/> &nbsp;Tech Arsenal
 
@@ -218,12 +229,14 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ▼ WAVE DIVIDER 4 — deep wave flowing right ▼ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:7C3AED,100:2D1B69&height=80&section=footer&reversal=true" width="100%" />
+<!-- ④ CYLINDER — curved band, reversed light-to-dark (unique: cylinder reversed) -->
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:A78BFA,33:7C3AED,66:4C1D95,100:1E0A4E&height=90&reversal=true" width="100%" />
 
 ---
 
-<!-- ░░  SECTION 5 — SKILL PROFICIENCY  ░░ -->
+<!-- ╔══════════════════════════════╗
+     ║   §5 · SKILL PROFICIENCY    ║
+     ╚══════════════════════════════╝ -->
 
 ## 🎯 &nbsp;Skill Proficiency
 
@@ -244,12 +257,14 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ▼ EGG DIVIDER 5 — dark mountains from bottom ▼ -->
-<img src="https://capsule-render.vercel.app/api?type=egg&color=0:0D0221,25:160637,50:2D1B69,75:5B21B6,100:7C3AED&height=80" width="100%" />
+<!-- ⑤ ROUNDED — smooth rounded arch, dark base (unique: rounded + tall height) -->
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0D0221,25:1E0A4E,55:3D2080,80:6D28D9,100:A78BFA&height=100" width="100%" />
 
 ---
 
-<!-- ░░  SECTION 6 — GITHUB ANALYTICS  ░░ -->
+<!-- ╔══════════════════════════════╗
+     ║   §6 · GITHUB ANALYTICS     ║
+     ╚══════════════════════════════╝ -->
 
 ## 📊 &nbsp;GitHub Analytics
 
@@ -265,12 +280,14 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ▼ WAVE DIVIDER 6 — flowing left, brighter ▼ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,40:6D28D9,80:4C1D95,100:1E0A4E&height=80&section=footer&reversal=false" width="100%" />
+<!-- ⑥ EGG REVERSED — peaks fade bright-to-dark (unique: egg reversed) -->
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:A78BFA,25:7C3AED,50:5B21B6,75:2D1B69,100:0D0221&height=90&reversal=true" width="100%" />
 
 ---
 
-<!-- ░░  SECTION 7 — CONTRIBUTION ACTIVITY  ░░ -->
+<!-- ╔══════════════════════════════╗
+     ║   §7 · CONTRIBUTION ACTIVITY║
+     ╚══════════════════════════════╝ -->
 
 ## 📈 &nbsp;Contribution Activity
 
@@ -290,12 +307,14 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ▼ EGG DIVIDER 7 — reversed, violet to deep ▼ -->
-<img src="https://capsule-render.vercel.app/api?type=egg&color=0:A78BFA,30:7C3AED,55:4C1D95,80:1E0A4E,100:0D0221&height=80&reversal=true" width="100%" />
+<!-- ⑦ WAVING REVERSED — wave cresting right-to-left (unique: waving reversal=true + taller) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,30:1E0A4E,60:4C1D95,100:7C3AED&height=100&section=footer&reversal=true" width="100%" />
 
 ---
 
-<!-- ░░  SECTION 8 — CONTRIBUTION SNAKE  ░░ -->
+<!-- ╔══════════════════════════════╗
+     ║   §8 · SNAKE                ║
+     ╚══════════════════════════════╝ -->
 
 ## 🐍 &nbsp;Contribution Snake
 
@@ -309,12 +328,14 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ▼ WAVE DIVIDER 8 — slow dark wave ▼ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E0A4E,35:2D1B69,65:3D2080,100:7C3AED&height=80&section=footer&reversal=true" width="100%" />
+<!-- ⑧ SLICE — sharp diagonal cut, violet diagonal (unique: slice) -->
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0D0221,40:2D1B69,70:6D28D9,100:A78BFA&height=80" width="100%" />
 
 ---
 
-<!-- ░░  SECTION 9 — MY JOURNEY  ░░ -->
+<!-- ╔══════════════════════════════╗
+     ║   §9 · MY JOURNEY           ║
+     ╚══════════════════════════════╝ -->
 
 ## 🗺️ &nbsp;My Journey
 
@@ -350,12 +371,14 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ▼ EGG DIVIDER 9 — mid-sweep, forward ▼ -->
-<img src="https://capsule-render.vercel.app/api?type=egg&color=0:0D0221,20:1E0A4E,45:3D2080,70:6D28D9,100:A78BFA&height=80" width="100%" />
+<!-- ⑨ RECT — solid flat 4px gradient band (unique: rect with 5-stop gradient) -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,20:0D0221,40:2D1B69,60:7C3AED,80:A78BFA,100:C4B5FD&height=6" width="100%" />
 
 ---
 
-<!-- ░░  SECTION 10 — DOMAINS  ░░ -->
+<!-- ╔══════════════════════════════╗
+     ║   §10 · DOMAINS             ║
+     ╚══════════════════════════════╝ -->
 
 ## 🚀 &nbsp;Domains of Expertise
 
@@ -410,12 +433,14 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ▼ WAVE DIVIDER 10 — bright crest ▼ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,30:7C3AED,60:5B21B6,100:2D1B69&height=80&section=footer&reversal=false" width="100%" />
+<!-- ⑩ CYLINDER — smooth cylinder curve, rising from dark (unique: cylinder forward) -->
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0D0221,25:1E0A4E,50:3D2080,75:6D28D9,100:A78BFA&height=90" width="100%" />
 
 ---
 
-<!-- ░░  SECTION 11 — ROADMAP  ░░ -->
+<!-- ╔══════════════════════════════╗
+     ║   §11 · ROADMAP             ║
+     ╚══════════════════════════════╝ -->
 
 ## 🎯 &nbsp;Current Focus & Roadmap
 
@@ -431,12 +456,14 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ▼ EGG DIVIDER 11 — reversed deep ▼ -->
-<img src="https://capsule-render.vercel.app/api?type=egg&color=0:7C3AED,25:5B21B6,50:3D2080,75:1E0A4E,100:0D0221&height=80&reversal=true" width="100%" />
+<!-- ⑪ EGG TALL — extra tall mountains, mid-tone (unique: egg height=120) -->
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:A78BFA,20:7C3AED,45:5B21B6,70:2D1B69,100:0D0221&height=120" width="100%" />
 
 ---
 
-<!-- ░░  SECTION 12 — DEVELOPER MINDSET  ░░ -->
+<!-- ╔══════════════════════════════╗
+     ║   §12 · DEVELOPER MINDSET   ║
+     ╚══════════════════════════════╝ -->
 
 ## 💡 &nbsp;Developer Mindset
 
@@ -479,12 +506,14 @@ me.daily_loop()
 
 </div>
 
-<!-- ▼ WAVE DIVIDER 12 — flowing back up ▼ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B69,40:5B21B6,75:7C3AED,100:A78BFA&height=80&section=footer&reversal=true" width="100%" />
+<!-- ⑫ WAVING TALL — deep tall wave, violet bloom (unique: waving height=110 footer) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,25:2D1B69,55:5B21B6,80:8B5CF6,100:C4B5FD&height=110&section=footer" width="100%" />
 
 ---
 
-<!-- ░░  SECTION 13 — QUICK FACTS  ░░ -->
+<!-- ╔══════════════════════════════╗
+     ║   §13 · QUICK FACTS         ║
+     ╚══════════════════════════════╝ -->
 
 ## ⚡ &nbsp;Quick Facts
 
@@ -519,12 +548,14 @@ me.daily_loop()
 
 </div>
 
-<!-- ▼ EGG DIVIDER 13 — forward sweep, violet bloom ▼ -->
-<img src="https://capsule-render.vercel.app/api?type=egg&color=0:160637,20:2D1B69,45:4C1D95,70:7C3AED,100:C4B5FD&height=80" width="100%" />
+<!-- ⑬ SLICE REVERSED — diagonal cut, light slashing down-left (unique: slice reversal=false) -->
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:C4B5FD,33:8B5CF6,66:5B21B6,100:0D0221&height=80&reversal=false" width="100%" />
 
 ---
 
-<!-- ░░  SECTION 14 — LET'S COLLABORATE  ░░ -->
+<!-- ╔══════════════════════════════╗
+     ║   §14 · LET'S COLLABORATE   ║
+     ╚══════════════════════════════╝ -->
 
 ## 🤝 &nbsp;Let's Collaborate
 
@@ -563,16 +594,19 @@ me.daily_loop()
 
 </div>
 
-<!-- ▼ WAVE DIVIDER 14 — final descent wave ▼ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C4B5FD,25:A78BFA,55:7C3AED,80:4C1D95,100:1E0A4E&height=80&section=footer&reversal=false" width="100%" />
+<!-- ⑭ SOFT REVERSED — gentle slope fading light→void (unique: soft reversed + tall) -->
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:A78BFA,40:5B21B6,80:1E0A4E,100:000000&height=70&reversal=true" width="100%" />
 
 ---
 
-<!-- ░░  SECTION 15 — FOOTER  ░░ -->
+<!-- ╔══════════════════════════════╗
+     ║   §15 · FOOTER              ║
+     ╚══════════════════════════════╝ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=shark&color=0:2D1B69,40:160637,75:0D0221,100:000000&height=100&section=footer&reversal=true" width="100%" />
+<!-- FOOTER: shark reversed + egg stack + waving base — 3-layer closure -->
+<img src="https://capsule-render.vercel.app/api?type=shark&color=0:2D1B69,35:160637,70:0D0221,100:000000&height=100&section=footer&reversal=true" width="100%" />
 
 <br/>
 
@@ -586,10 +620,10 @@ me.daily_loop()
 
 <sub>✦ &nbsp;<b>⭐ Star my repos if you find them useful</b>&nbsp;·&nbsp;<b>💬 DM me for collaborations & research</b>&nbsp;·&nbsp;<b>🌐 <a href="https://shyamkishorsah.com.np">shyamkishorsah.com.np</a></b>&nbsp; ✦</sub>
 
-<br/><br/>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=egg&color=0:0D0221,20:160637,45:2D1B69,70:4C1D95,100:7C3AED&height=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:0D0221,30:2D1B69,60:5B21B6,100:7C3AED&height=55" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:0D0221,70:160637,100:2D1B69&height=90&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:0D0221,55:160637,80:1E0A4E,100:2D1B69&height=80&section=footer" width="100%" />
 
 </div>
