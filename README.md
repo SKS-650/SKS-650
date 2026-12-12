@@ -6,7 +6,6 @@
 <div align="center">
 
 <!-- ░░░  §1 · HERO  ░░░ -->
-
 <img src="https://capsule-render.vercel.app/api?type=shark&color=0:000000,30:0D0221,60:160637,85:1E0A4E,100:2D1B69&height=170&section=header&reversal=false" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&color=0:7C3AED,100:A78BFA&height=130&text=Shyam%20Kishor%20Sah&fontSize=72&fontColor=FFFFFF&fontAlignY=70&animation=fadeIn" width="100%" />
@@ -15,10 +14,12 @@
 
 <br/>
 
+<!-- Animated typing SVG -->
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=22&duration=2500&pause=750&color=A78BFA&background=00000000&center=true&vCenter=true&width=820&height=52&lines=Building+Intelligent+AI+Systems+%F0%9F%A4%96;Deep+Learning+%26+Computer+Vision+Engineer+%F0%9F%A7%A0;Full+Stack+%7C+Django+%7C+React+%7C+Node.js+%F0%9F%8C%90;LLMs+%7C+AI+Agents+%26+Transformers+%F0%9F%94%AD;From+Nepal+%F0%9F%87%B3%F0%9F%87%B5+%E2%80%94+Building+for+the+World+%F0%9F%9A%80;AI+Research+Engineer+in+the+Making+%F0%9F%8E%AF" alt="Typing SVG" />
 
 <br/><br/>
 
+<!-- Social links -->
 <a href="https://github.com/SKS-650"><img src="https://img.shields.io/badge/GitHub-SKS--650-A78BFA?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0221" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/shyam-kishor-sah-614605356/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0221" /></a>&nbsp;
 <a href="https://www.youtube.com/@shyamkishorsah789"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D0221" /></a>&nbsp;
@@ -26,6 +27,7 @@
 
 <br/><br/>
 
+<!-- Live stat pills -->
 <img src="https://komarev.com/ghpvc/?username=SKS-650&label=Profile+Views&color=7c3aed&style=for-the-badge&abbreviated=true" />&nbsp;
 <img src="https://img.shields.io/github/followers/SKS-650?label=Followers&style=for-the-badge&color=5b21b6&logo=github&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-%2300C853?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=0D0221" />&nbsp;
@@ -33,6 +35,7 @@
 
 <br/><br/>
 
+<!-- Tech ticker -->
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />&nbsp;
@@ -46,7 +49,6 @@
 
 </div>
 
-<!-- ①  type=waving  h=90  dark→purple  forward — unique shape+color combo -->
 <img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave1.svg" width="100%" />
 
 ---
@@ -98,7 +100,6 @@
 
 </div>
 
-<!-- ②  type=egg  h=100  purple→light  forward mountains — unique: egg forward tall -->
 <img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave3.svg" width="100%" />
 
 ---
@@ -158,7 +159,6 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ③  type=cylinder  h=90  light→dark  reversed — unique: cylinder shape reversed -->
 <img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave2.svg" width="100%" />
 
 ---
@@ -170,25 +170,21 @@ HuggingFace Ecosystem
 <div align="center">
 
 **◈ Languages**
-
 <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,typescript&theme=dark&perline=6" />
 
 <br/><br/>
 
 **◈ Frontend**
-
 <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark&perline=6" />
 
 <br/><br/>
 
 **◈ Backend & APIs**
-
 <img src="https://skillicons.dev/icons?i=django,nodejs,express,flask,fastapi,graphql&theme=dark&perline=6" />
 
 <br/><br/>
 
 **◈ AI · ML · Deep Learning**
-
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,anaconda,jupyter&theme=dark&perline=6" />
 
 <br/>
@@ -207,18 +203,15 @@ HuggingFace Ecosystem
 <br/><br/>
 
 **◈ Databases**
-
 <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,sqlite,redis&theme=dark&perline=5" />
 
 <br/><br/>
 
 **◈ DevOps · Cloud · Tools**
-
 <img src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,vscode,postman,figma&theme=dark&perline=8" />
 
 </div>
 
-<!-- ④  type=rounded  h=110  void→bloom — unique: rounded arch tall -->
 <img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave5.svg" width="100%" />
 
 ---
@@ -244,7 +237,6 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ⑤  type=waving  h=100  reversal=true  purple→deep — unique: waving reversed taller -->
 <img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave4.svg" width="100%" />
 
 ---
@@ -265,7 +257,6 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ⑥  type=egg  h=90  reversed  light→void — unique: egg reversed -->
 <img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave6.svg" width="100%" />
 
 ---
@@ -290,7 +281,6 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ⑦  type=slice  h=80  deep diagonal — unique: slice shape different color -->
 <img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave7.svg" width="100%" />
 
 ---
@@ -302,15 +292,14 @@ HuggingFace Ecosystem
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/SKS-650/SKS-650/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
 </div>
 
-<!-- ⑧  type=soft  h=55  dark gradient — unique: soft slope subtle -->
-<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave1.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave2.svg" width="100%" />
 
 ---
 
@@ -350,8 +339,7 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ⑨  type=cylinder  h=85  forward dark→bright — unique: cylinder forward different stops -->
-<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave2.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave3.svg" width="100%" />
 
 ---
 
@@ -410,8 +398,7 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ⑩  type=waving  h=110  bright→deep  forward — unique: waving tall bright crest -->
-<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave3.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave5.svg" width="100%" />
 
 ---
 
@@ -431,8 +418,7 @@ HuggingFace Ecosystem
 
 </div>
 
-<!-- ⑪  type=egg  h=120  tall forward deep — unique: egg tallest version -->
-<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave5.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave6.svg" width="100%" />
 
 ---
 
@@ -479,7 +465,6 @@ me.daily_loop()
 
 </div>
 
-<!-- ⑫  type=slice  h=80  reversed diagonal — unique: slice reversed different color -->
 <img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave4.svg" width="100%" />
 
 ---
@@ -519,8 +504,7 @@ me.daily_loop()
 
 </div>
 
-<!-- ⑬  type=soft  h=65  reversed bright→void — unique: soft reversed -->
-<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave6.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave7.svg" width="100%" />
 
 ---
 
@@ -563,16 +547,13 @@ me.daily_loop()
 
 </div>
 
-<!-- ⑭  type=rounded  h=100  reversed arch — unique: rounded reversed -->
-<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave7.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave1.svg" width="100%" />
 
 ---
 
 <!-- ░░░  §15 · FOOTER  ░░░ -->
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=shark&color=0:2D1B69,35:160637,70:0D0221,100:000000&height=100&section=footer&reversal=true" width="100%" />
 
 <br/>
 
@@ -588,8 +569,6 @@ me.daily_loop()
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave3.svg" width="100%" />
-
-<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave1.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave6.svg" width="100%" />
 
 </div>
