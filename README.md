@@ -217,8 +217,10 @@
 
 <br/><br/>
 
-<!-- ── ROW 2 · Glassmorphism stats card (raghu24k — animated SVG dark UI) ── -->
-<img src="https://github-all-stats.vercel.app/api?username=SKS-650&v=1" alt="GitHub All Stats" width="80%" />
+<!-- ── ROW 2 · Streak + Stats side by side ── -->
+<img src="https://streak-stats.demolab.com?user=SKS-650&theme=tokyonight-duo&hide_border=true&background=0D0221&ring=A78BFA&fire=FF6B6B&currStreakLabel=A78BFA&sideLabels=CDD9E5&dates=8B92A5&border_radius=10" height="175" />
+&nbsp;
+<img src="https://github-readme-stats.vercel.app/api?username=SKS-650&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&icon_color=7C3AED&text_color=CDD9E5&ring_color=7C3AED&count_private=true&include_all_commits=true" height="175" />
 
 <br/><br/>
 
