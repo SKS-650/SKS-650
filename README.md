@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<!-- ░░░░░░░░  SECTION 1 — HERO HEADER  ░░░░░░░░ -->
+<!-- ░░  SECTION 1 — HERO HEADER  ░░ -->
 
 <img src="https://capsule-render.vercel.app/api?type=shark&color=0:000000,30:0D0221,60:160637,85:1E0A4E,100:2D1B69&height=160&section=header&reversal=false" width="100%" />
 
@@ -19,7 +19,6 @@
 
 <br/><br/>
 
-<!-- SOCIAL LINKS -->
 <a href="https://github.com/SKS-650"><img src="https://img.shields.io/badge/GitHub-SKS--650-A78BFA?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0221" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/shyam-kishor-sah-614605356/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0221" /></a>&nbsp;
 <a href="https://www.youtube.com/@shyamkishorsah789"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D0221" /></a>&nbsp;
@@ -27,7 +26,6 @@
 
 <br/><br/>
 
-<!-- STAT PILLS -->
 <img src="https://komarev.com/ghpvc/?username=SKS-650&label=Profile+Views&color=7c3aed&style=for-the-badge&abbreviated=true" />&nbsp;
 <img src="https://img.shields.io/github/followers/SKS-650?label=Followers&style=for-the-badge&color=5b21b6&logo=github&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-%2300C853?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=0D0221" />&nbsp;
@@ -35,7 +33,6 @@
 
 <br/><br/>
 
-<!-- TECH TICKER -->
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />&nbsp;
@@ -49,11 +46,12 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D0221,100:160637&height=22" width="100%" />
+<!-- ▼ EGG DIVIDER 1 — dark→purple mountains sweeping right ▼ -->
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:000000,15:0D0221,35:160637,55:1E0A4E,75:2D1B69,100:7C3AED&height=80" width="100%" />
 
 ---
 
-<!-- ░░░░░░░░  SECTION 2 — ABOUT ME  ░░░░░░░░ -->
+<!-- ░░  SECTION 2 — ABOUT ME  ░░ -->
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26"/> &nbsp;`whoami`
 
@@ -100,11 +98,12 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
+<!-- ▼ WAVE DIVIDER 2 — purple wave flowing left ▼ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:5B21B6,100:2D1B69&height=80&section=footer&reversal=false" width="100%" />
 
 ---
 
-<!-- ░░░░░░░░  SECTION 3 — CURRENTLY HACKING ON  ░░░░░░░░ -->
+<!-- ░░  SECTION 3 — CURRENTLY HACKING ON  ░░ -->
 
 ## 🔥 &nbsp;Currently Hacking On
 
@@ -159,11 +158,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
+<!-- ▼ EGG DIVIDER 3 — lighter peaks, reversed sweep ▼ -->
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:2D1B69,20:3D2080,45:5B21B6,70:7C3AED,100:A78BFA&height=80&reversal=true" width="100%" />
 
 ---
 
-<!-- ░░░░░░░░  SECTION 4 — TECH STACK  ░░░░░░░░ -->
+<!-- ░░  SECTION 4 — TECH STACK  ░░ -->
 
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="26"/> &nbsp;Tech Arsenal
 
@@ -218,11 +218,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
+<!-- ▼ WAVE DIVIDER 4 — deep wave flowing right ▼ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:7C3AED,100:2D1B69&height=80&section=footer&reversal=true" width="100%" />
 
 ---
 
-<!-- ░░░░░░░░  SECTION 5 — SKILL PROFICIENCY  ░░░░░░░░ -->
+<!-- ░░  SECTION 5 — SKILL PROFICIENCY  ░░ -->
 
 ## 🎯 &nbsp;Skill Proficiency
 
@@ -243,11 +244,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
+<!-- ▼ EGG DIVIDER 5 — dark mountains from bottom ▼ -->
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:0D0221,25:160637,50:2D1B69,75:5B21B6,100:7C3AED&height=80" width="100%" />
 
 ---
 
-<!-- ░░░░░░░░  SECTION 6 — GITHUB ANALYTICS  ░░░░░░░░ -->
+<!-- ░░  SECTION 6 — GITHUB ANALYTICS  ░░ -->
 
 ## 📊 &nbsp;GitHub Analytics
 
@@ -263,11 +265,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
+<!-- ▼ WAVE DIVIDER 6 — flowing left, brighter ▼ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,40:6D28D9,80:4C1D95,100:1E0A4E&height=80&section=footer&reversal=false" width="100%" />
 
 ---
 
-<!-- ░░░░░░░░  SECTION 7 — CONTRIBUTION ACTIVITY  ░░░░░░░░ -->
+<!-- ░░  SECTION 7 — CONTRIBUTION ACTIVITY  ░░ -->
 
 ## 📈 &nbsp;Contribution Activity
 
@@ -287,11 +290,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
+<!-- ▼ EGG DIVIDER 7 — reversed, violet to deep ▼ -->
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:A78BFA,30:7C3AED,55:4C1D95,80:1E0A4E,100:0D0221&height=80&reversal=true" width="100%" />
 
 ---
 
-<!-- ░░░░░░░░  SECTION 8 — CONTRIBUTION SNAKE  ░░░░░░░░ -->
+<!-- ░░  SECTION 8 — CONTRIBUTION SNAKE  ░░ -->
 
 ## 🐍 &nbsp;Contribution Snake
 
@@ -305,11 +309,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
+<!-- ▼ WAVE DIVIDER 8 — slow dark wave ▼ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E0A4E,35:2D1B69,65:3D2080,100:7C3AED&height=80&section=footer&reversal=true" width="100%" />
 
 ---
 
-<!-- ░░░░░░░░  SECTION 9 — MY JOURNEY  ░░░░░░░░ -->
+<!-- ░░  SECTION 9 — MY JOURNEY  ░░ -->
 
 ## 🗺️ &nbsp;My Journey
 
@@ -345,11 +350,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
+<!-- ▼ EGG DIVIDER 9 — mid-sweep, forward ▼ -->
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:0D0221,20:1E0A4E,45:3D2080,70:6D28D9,100:A78BFA&height=80" width="100%" />
 
 ---
 
-<!-- ░░░░░░░░  SECTION 10 — DOMAINS  ░░░░░░░░ -->
+<!-- ░░  SECTION 10 — DOMAINS  ░░ -->
 
 ## 🚀 &nbsp;Domains of Expertise
 
@@ -404,11 +410,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
+<!-- ▼ WAVE DIVIDER 10 — bright crest ▼ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,30:7C3AED,60:5B21B6,100:2D1B69&height=80&section=footer&reversal=false" width="100%" />
 
 ---
 
-<!-- ░░░░░░░░  SECTION 11 — ROADMAP  ░░░░░░░░ -->
+<!-- ░░  SECTION 11 — ROADMAP  ░░ -->
 
 ## 🎯 &nbsp;Current Focus & Roadmap
 
@@ -424,11 +431,12 @@ HuggingFace Ecosystem
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
+<!-- ▼ EGG DIVIDER 11 — reversed deep ▼ -->
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:7C3AED,25:5B21B6,50:3D2080,75:1E0A4E,100:0D0221&height=80&reversal=true" width="100%" />
 
 ---
 
-<!-- ░░░░░░░░  SECTION 12 — DEVELOPER MINDSET  ░░░░░░░░ -->
+<!-- ░░  SECTION 12 — DEVELOPER MINDSET  ░░ -->
 
 ## 💡 &nbsp;Developer Mindset
 
@@ -471,11 +479,12 @@ me.daily_loop()
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
+<!-- ▼ WAVE DIVIDER 12 — flowing back up ▼ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B69,40:5B21B6,75:7C3AED,100:A78BFA&height=80&section=footer&reversal=true" width="100%" />
 
 ---
 
-<!-- ░░░░░░░░  SECTION 13 — QUICK FACTS  ░░░░░░░░ -->
+<!-- ░░  SECTION 13 — QUICK FACTS  ░░ -->
 
 ## ⚡ &nbsp;Quick Facts
 
@@ -510,11 +519,12 @@ me.daily_loop()
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
+<!-- ▼ EGG DIVIDER 13 — forward sweep, violet bloom ▼ -->
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:160637,20:2D1B69,45:4C1D95,70:7C3AED,100:C4B5FD&height=80" width="100%" />
 
 ---
 
-<!-- ░░░░░░░░  SECTION 14 — LET'S COLLABORATE  ░░░░░░░░ -->
+<!-- ░░  SECTION 14 — LET'S COLLABORATE  ░░ -->
 
 ## 🤝 &nbsp;Let's Collaborate
 
@@ -553,9 +563,12 @@ me.daily_loop()
 
 </div>
 
+<!-- ▼ WAVE DIVIDER 14 — final descent wave ▼ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C4B5FD,25:A78BFA,55:7C3AED,80:4C1D95,100:1E0A4E&height=80&section=footer&reversal=false" width="100%" />
+
 ---
 
-<!-- ░░░░░░░░  SECTION 15 — FOOTER  ░░░░░░░░ -->
+<!-- ░░  SECTION 15 — FOOTER  ░░ -->
 
 <div align="center">
 
@@ -574,6 +587,8 @@ me.daily_loop()
 <sub>✦ &nbsp;<b>⭐ Star my repos if you find them useful</b>&nbsp;·&nbsp;<b>💬 DM me for collaborations & research</b>&nbsp;·&nbsp;<b>🌐 <a href="https://shyamkishorsah.com.np">shyamkishorsah.com.np</a></b>&nbsp; ✦</sub>
 
 <br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:0D0221,20:160637,45:2D1B69,70:4C1D95,100:7C3AED&height=60" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:0D0221,70:160637,100:2D1B69&height=90&section=footer" width="100%" />
 
