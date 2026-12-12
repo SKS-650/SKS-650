@@ -1,21 +1,21 @@
-﻿<!-- ═══════════════════════════════════════════════════════════════════
-     ░  S H Y A M  K I S H O R  S A H  —  GitHub Profile README  ░
-     ░  Ultra-Premium · Dark Cyber-Violet · Animated · 2025        ░
-     ═══════════════════════════════════════════════════════════════════ -->
+﻿<!-- ═══════════════════════════════════════════════════════════
+     SHYAM KISHOR SAH · GitHub Profile README · 2025
+     Ultra-Premium · Dark Cyber-Violet · Fully Animated
+     ═══════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<!-- ════════════  HERO HEADER  ════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=shark&color=0:000000,25:0D0221,55:160637,80:1E0A4E,100:2D1B69&height=170&section=header&reversal=false" width="100%" />
+<!-- ░░░░░░░░  SECTION 1 — HERO HEADER  ░░░░░░░░ -->
+
+<img src="https://capsule-render.vercel.app/api?type=shark&color=0:000000,30:0D0221,60:160637,85:1E0A4E,100:2D1B69&height=160&section=header&reversal=false" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&color=0:7C3AED,100:A78BFA&height=130&text=Shyam%20Kishor%20Sah&fontSize=72&fontColor=FFFFFF&fontAlignY=70&animation=fadeIn" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:2D1B69,50:7C3AED,100:A78BFA&height=48&reversal=true" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:2D1B69,50:7C3AED,100:A78BFA&height=45&reversal=true" width="100%" />
 
 <br/>
 
-<!-- ANIMATED TYPING SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=22&duration=2500&pause=750&color=A78BFA&background=00000000&center=true&vCenter=true&width=820&height=52&lines=Building+Intelligent+AI+Systems+%F0%9F%A4%96;Deep+Learning+%26+Computer+Vision+Engineer+%F0%9F%A7%A0;Full+Stack+%7C+Django+%7C+React+%7C+Node.js+%F0%9F%8C%90;LLMs+%7C+AI+Agents+%26+Transformers+%F0%9F%94%AD;From+Nepal+%F0%9F%87%B3%F0%9F%87%B5+%E2%80%94+Building+for+the+World+%F0%9F%9A%80;Open+Source+%7C+Research+%7C+Innovation+%F0%9F%94%AC;AI+Research+Engineer+in+the+Making+%F0%9F%8E%AF" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=22&duration=2500&pause=750&color=A78BFA&background=00000000&center=true&vCenter=true&width=820&height=52&lines=Building+Intelligent+AI+Systems+%F0%9F%A4%96;Deep+Learning+%26+Computer+Vision+Engineer+%F0%9F%A7%A0;Full+Stack+%7C+Django+%7C+React+%7C+Node.js+%F0%9F%8C%90;LLMs+%7C+AI+Agents+%26+Transformers+%F0%9F%94%AD;From+Nepal+%F0%9F%87%B3%F0%9F%87%B5+%E2%80%94+Building+for+the+World+%F0%9F%9A%80;AI+Research+Engineer+in+the+Making+%F0%9F%8E%AF" alt="Typing SVG" />
 
 <br/><br/>
 
@@ -27,7 +27,7 @@
 
 <br/><br/>
 
-<!-- LIVE STAT PILLS -->
+<!-- STAT PILLS -->
 <img src="https://komarev.com/ghpvc/?username=SKS-650&label=Profile+Views&color=7c3aed&style=for-the-badge&abbreviated=true" />&nbsp;
 <img src="https://img.shields.io/github/followers/SKS-650?label=Followers&style=for-the-badge&color=5b21b6&logo=github&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-%2300C853?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=0D0221" />&nbsp;
@@ -35,7 +35,7 @@
 
 <br/><br/>
 
-<!-- ANIMATED TECH TICKER ROW -->
+<!-- TECH TICKER -->
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />&nbsp;
@@ -49,52 +49,62 @@
 
 </div>
 
-<!-- ▓ TRANSITION ▓ -->
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D0221,100:160637&height=22" width="100%" />
 
 ---
 
-<!-- ══════════════════════════  ABOUT ME  ══════════════════════════ -->
-
-<img align="right" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="355" alt="Coder GIF" />
+<!-- ░░░░░░░░  SECTION 2 — ABOUT ME  ░░░░░░░░ -->
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26"/> &nbsp;`whoami`
 
+<div align="center">
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
 ```python
-╔══════════════════════════════════════════════╗
-║        SHYAM KISHOR SAH  ·  2025            ║
-╠══════════════════════════════════════════════╣
-║  role    →  AI/ML Engineer                  ║
-║             Full Stack Developer             ║
-║  degree  →  B.E. Computer Engineering (CSE) ║
-║  base    →  Nepal  🇳🇵                      ║
-║  web     →  shyamkishorsah.com.np           ║
-╠══════════════════════════════════════════════╣
-║  now     →  YOLOv8 · LLMs · AI Agents      ║
-║  next    →  MLOps · Cloud · Research        ║
-║  goal    →  AI Research Engineer            ║
-╠══════════════════════════════════════════════╣
-║  motto   →  Learn → Build → Innovate  🔁   ║
-╚══════════════════════════════════════════════╝
+╔══════════════════════════════════════════╗
+║      SHYAM KISHOR SAH  ·  2025          ║
+╠══════════════════════════════════════════╣
+║  role   → AI/ML Engineer               ║
+║           Full Stack Developer          ║
+║  degree → B.E. Computer Engineering     ║
+║  base   → Nepal  🇳🇵                   ║
+║  web    → shyamkishorsah.com.np        ║
+╠══════════════════════════════════════════╣
+║  now    → YOLOv8 · LLMs · AI Agents   ║
+║  next   → MLOps · Cloud · Research     ║
+║  goal   → AI Research Engineer         ║
+╠══════════════════════════════════════════╣
+║  motto  → Learn → Build → Innovate 🔁 ║
+╚══════════════════════════════════════════╝
 ```
+
+</td>
+<td valign="top" width="50%">
 
 <br/>
 
 - 🎓 **B.E. Computer Engineering (CSE)** — research-first mindset
 - 🤖 Engineering **AI/ML systems** that solve real problems
-- 🌐 Crafting full-stack apps — **Django · React · Node.js · FastAPI**
+- 🌐 Full-stack apps — **Django · React · Node.js · FastAPI**
 - 👁️ Deep into **YOLOv8, OpenCV, CNNs** — Computer Vision
 - 🧬 Fascinated by **LLMs, Transformers & Generative AI**
 - ☁️ Levelling up in **MLOps · Docker · AWS · CI/CD**
 - 💡 Philosophy: *ideas → code → impact*
 
-<br clear="right"/>
+</td>
+</tr>
+</table>
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
 
 ---
 
-<!-- ══════════════════════════  CURRENTLY HACKING ON  ══════════════════════════ -->
+<!-- ░░░░░░░░  SECTION 3 — CURRENTLY HACKING ON  ░░░░░░░░ -->
 
 ## 🔥 &nbsp;Currently Hacking On
 
@@ -102,46 +112,47 @@
 
 <table>
 <tr>
-<td align="center" width="215">
+<td align="center" width="220">
 
 **🤖 AI Agents**
-```
-LangChain · RAG Pipelines
-Vector DBs · Tool Use
+
+LangChain · RAG Pipelines<br/>
+Vector DBs · Tool Use<br/>
 Autonomous Agent Loops
-```
+
 </td>
-<td align="center" width="215">
+<td align="center" width="220">
 
 **👁️ Computer Vision**
-```
-YOLOv8 Object Detection
-OpenCV · Pose Estimation
+
+YOLOv8 Object Detection<br/>
+OpenCV · Pose Estimation<br/>
 Real-Time Video Analysis
-```
+
 </td>
-<td align="center" width="215">
+<td align="center" width="220">
 
 **🌐 Full Stack**
-```
-Django REST · React
-FastAPI · PostgreSQL
+
+Django REST · React<br/>
+FastAPI · PostgreSQL<br/>
 Docker · AWS Deploy
-```
+
 </td>
-<td align="center" width="215">
+<td align="center" width="220">
 
 **🧬 LLM Research**
-```
-Fine-tuning Transformers
-Prompt Engineering
+
+Fine-tuning Transformers<br/>
+Prompt Engineering<br/>
 HuggingFace Ecosystem
-```
+
 </td>
 </tr>
 </table>
 
 <br/>
+
 <img src="https://img.shields.io/badge/Exploring-RAG_%26_Vector_Databases-7C3AED?style=flat-square&labelColor=0D0221&logo=databricks&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/Learning-MLOps_%26_AWS_Architecture-5B21B6?style=flat-square&labelColor=0D0221&logo=amazonaws&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/Building-AI_Powered_Web_Apps-A78BFA?style=flat-square&labelColor=0D0221&logo=react&logoColor=white" />
@@ -152,28 +163,32 @@ HuggingFace Ecosystem
 
 ---
 
-<!-- ══════════════════════════  TECH STACK  ══════════════════════════ -->
+<!-- ░░░░░░░░  SECTION 4 — TECH STACK  ░░░░░░░░ -->
 
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="26"/> &nbsp;Tech Arsenal
 
 <div align="center">
 
-### ◈ &nbsp;Languages
+**◈ Languages**
+
 <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,typescript&theme=dark&perline=6" />
 
-<br/>
+<br/><br/>
 
-### ◈ &nbsp;Frontend
+**◈ Frontend**
+
 <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark&perline=6" />
 
-<br/>
+<br/><br/>
 
-### ◈ &nbsp;Backend & APIs
+**◈ Backend & APIs**
+
 <img src="https://skillicons.dev/icons?i=django,nodejs,express,flask,fastapi,graphql&theme=dark&perline=6" />
 
-<br/>
+<br/><br/>
 
-### ◈ &nbsp;AI · ML · Deep Learning
+**◈ AI · ML · Deep Learning**
+
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,anaconda,jupyter&theme=dark&perline=6" />
 
 <br/>
@@ -191,12 +206,14 @@ HuggingFace Ecosystem
 
 <br/><br/>
 
-### ◈ &nbsp;Databases
+**◈ Databases**
+
 <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,sqlite,redis&theme=dark&perline=5" />
 
-<br/>
+<br/><br/>
 
-### ◈ &nbsp;DevOps · Cloud · Tools
+**◈ DevOps · Cloud · Tools**
+
 <img src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,vscode,postman,figma&theme=dark&perline=8" />
 
 </div>
@@ -205,24 +222,24 @@ HuggingFace Ecosystem
 
 ---
 
-<!-- ══════════════════════════  SKILL PROFICIENCY  ══════════════════════════ -->
+<!-- ░░░░░░░░  SECTION 5 — SKILL PROFICIENCY  ░░░░░░░░ -->
 
 ## 🎯 &nbsp;Skill Proficiency
 
 <div align="center">
 
-```
-  Python             ████████████████████░   92%  🔥
-  Machine Learning   ██████████████████░░░   88%  🔥
-  Deep Learning      █████████████████░░░░   85%
-  Computer Vision    ████████████████░░░░░   80%
-  Django / FastAPI   ███████████████░░░░░░   78%
-  React / Next.js    ██████████████░░░░░░░   75%
-  C / C++            █████████████░░░░░░░░   70%
-  Docker / DevOps    ████████████░░░░░░░░░   65%
-  AWS / Cloud        ██████████░░░░░░░░░░░   58%
-  LLMs / AI Agents   █████████░░░░░░░░░░░░   52%  🚀 Growing fast
-```
+| Skill | Proficiency | Level |
+|:---|:---:|:---:|
+| Python | `████████████████████` 92% | 🔥 Expert |
+| Machine Learning | `██████████████████░░` 88% | 🔥 Advanced |
+| Deep Learning | `█████████████████░░░` 85% | ⚡ Advanced |
+| Computer Vision | `████████████████░░░░` 80% | ⚡ Advanced |
+| Django / FastAPI | `███████████████░░░░░` 78% | 💪 Strong |
+| React / Next.js | `██████████████░░░░░░` 75% | 💪 Strong |
+| C / C++ | `█████████████░░░░░░░` 70% | 💪 Strong |
+| Docker / DevOps | `████████████░░░░░░░░` 65% | 📈 Growing |
+| AWS / Cloud | `██████████░░░░░░░░░░` 58% | 📈 Growing |
+| LLMs / AI Agents | `█████████░░░░░░░░░░░` 52% | 🚀 Scaling |
 
 </div>
 
@@ -230,15 +247,15 @@ HuggingFace Ecosystem
 
 ---
 
-<!-- ══════════════════════════  GITHUB ANALYTICS  ══════════════════════════ -->
+<!-- ░░░░░░░░  SECTION 6 — GITHUB ANALYTICS  ░░░░░░░░ -->
 
 ## 📊 &nbsp;GitHub Analytics
 
 <div align="center">
 
-<img height="182" src="https://github-readme-stats.vercel.app/api?username=SKS-650&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&icon_color=7C3AED&text_color=CDD9E5&ring_color=7C3AED&count_private=true&include_all_commits=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=SKS-650&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&icon_color=7C3AED&text_color=CDD9E5&ring_color=7C3AED&count_private=true&include_all_commits=true" />
 &nbsp;
-<img height="182" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SKS-650&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&text_color=CDD9E5&langs_count=8" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SKS-650&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&text_color=CDD9E5&langs_count=8" />
 
 <br/><br/>
 
@@ -250,42 +267,13 @@ HuggingFace Ecosystem
 
 ---
 
-<!-- ══════════════════════════  ACHIEVEMENTS  ══════════════════════════ -->
-
-## 🏆 &nbsp;Achievements & Highlights
-
-<div align="center">
-
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=SKS-650&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&icon_color=7C3AED&text_color=CDD9E5&ring_color=7C3AED&count_private=true&include_all_commits=true&show=reviews,discussions_started,prs_merged,prs_merged_percentage&rank_icon=github" />
-&nbsp;
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SKS-650&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&text_color=CDD9E5&langs_count=6" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/%F0%9F%A4%96_AI_%26_ML_Engineer-TensorFlow_%7C_PyTorch_%7C_YOLO_%7C_LLMs-7C3AED?style=for-the-badge&labelColor=0D0221" /><br/>
-<img src="https://img.shields.io/badge/%F0%9F%8C%90_Full_Stack_Dev-Django_%7C_React_%7C_Node.js_%7C_FastAPI-5B21B6?style=for-the-badge&labelColor=0D0221" /><br/>
-<img src="https://img.shields.io/badge/%F0%9F%91%81%EF%B8%8F_Computer_Vision-YOLOv8_%7C_OpenCV_%7C_CNNs_%7C_Detection-A78BFA?style=for-the-badge&labelColor=0D0221" /><br/>
-<img src="https://img.shields.io/badge/%F0%9F%94%AC_Open_Source-Contributor_%7C_Researcher_%7C_Builder-6D28D9?style=for-the-badge&labelColor=0D0221" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
-
----
-
-<!-- ══════════════════════════  CONTRIBUTION ACTIVITY  ══════════════════════════ -->
+<!-- ░░░░░░░░  SECTION 7 — CONTRIBUTION ACTIVITY  ░░░░░░░░ -->
 
 ## 📈 &nbsp;Contribution Activity
 
 <div align="center">
 
 <img src="https://github.pumbas.net/api/contributions/SKS-650?background=%230D0221&border=%237C3AED&area=%232D1B69&line=%23A78BFA&point=%23FFFFFF&area_opacity=0.4" alt="Contribution Graph" width="100%" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=SKS-650&theme=tokyonight-duo&hide_border=true&background=0D0221&ring=A78BFA&fire=FF6B6B&currStreakLabel=A78BFA&sideLabels=CDD9E5&dates=8B92A5&border_radius=10" height="175" />
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api?username=SKS-650&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&icon_color=7C3AED&text_color=CDD9E5&ring_color=7C3AED&count_private=true&include_all_commits=true" height="175" />
 
 <br/><br/>
 
@@ -299,11 +287,11 @@ HuggingFace Ecosystem
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
 
 ---
 
-<!-- ══════════════════════════  SNAKE  ══════════════════════════ -->
+<!-- ░░░░░░░░  SECTION 8 — CONTRIBUTION SNAKE  ░░░░░░░░ -->
 
 ## 🐍 &nbsp;Contribution Snake
 
@@ -317,137 +305,102 @@ HuggingFace Ecosystem
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
 
 ---
 
-<!-- ══════════════════════════  JOURNEY TIMELINE  ══════════════════════════ -->
+<!-- ░░░░░░░░  SECTION 9 — MY JOURNEY  ░░░░░░░░ -->
 
 ## 🗺️ &nbsp;My Journey
 
 <div align="center">
 
-```
-  2021 ──┬──────────────────────────────────────────────────────────
-         │  🏫  Completed SEE (Secondary Education Examination)
-         │  📚  Started +2 Science (NEB: Physics, Chemistry, Maths)
-         │  💡  First exposure to computers and programming basics
-         │
-  2022 ──┼──────────────────────────────────────────────────────────
-         │  🖥️  Deepened interest in computers and technology
-         │  📐  Strong foundation in Maths and Science subjects
-         │  🔍  Engineering entrance examination preparation begins
-         │
-  2023 ──┼──────────────────────────────────────────────────────────
-         │  🎓  Completed +2 Science — NEB Board Examination
-         │  🏆  Cracked Engineering Entrance Exam successfully
-         │  🚀  Started B.E. Computer Engineering (CSE)
-         │  💻  First programs in C — learned DSA fundamentals
-         │  🐍  Discovered Python — fell in love instantly
-         │
-  2024 ──┼──────────────────────────────────────────────────────────
-         │  🌐  Built first websites — HTML · CSS · Bootstrap · JS
-         │  ⚙️  Learned Django and Node.js backend development
-         │  🤖  Deep dived into AI · TensorFlow · PyTorch
-         │  👁️  Explored Computer Vision · OpenCV · CNNs
-         │  📊  Mastered Data Science — NumPy · Pandas · Matplotlib
-         │  🐙  Started open-source contributions on GitHub
-         │  🌍  Launched portfolio — shyamkishorsah.com.np
-         │
-  2025 ──┼──────────────────────────────────────────────────────────
-         │  🔭  YOLOv8 object detection and real-time CV projects
-         │  🧬  Exploring LLMs · HuggingFace · Transformers
-         │  ☁️  Learning Docker · AWS · CI/CD · MLOps
-         │  🤝  Building AI Agents with LangChain and RAG pipelines
-         │  📡  Full Stack AI-powered web applications
-         │  🔬  Pursuing AI Research Engineer path
-         │  ✨  Still in B.E. CSE — building and learning every day
-         │
-  → ─────┴──────────────────────── [ B.E. CSE ongoing · 2026 ]
-```
+| Year | Milestone |
+|:---:|:---|
+| **2021** | 🏫 Completed **SEE** (Secondary Education Examination) |
+| **2021** | 📚 Started **+2 Science** — NEB (Physics, Chemistry, Maths) |
+| **2021** | 💡 First exposure to computers and programming basics |
+| **2022** | 🖥️ Deepened interest in computers and technology |
+| **2022** | 📐 Strong foundation in Maths and Science |
+| **2022** | 🔍 Engineering entrance examination preparation begins |
+| **2023** | 🎓 Completed **+2 Science** — NEB Board Examination |
+| **2023** | 🏆 Cracked Engineering Entrance Exam successfully |
+| **2023** | 🚀 Started **B.E. Computer Engineering (CSE)** |
+| **2023** | 💻 First programs in C — learned DSA fundamentals |
+| **2023** | 🐍 Discovered Python — fell in love instantly |
+| **2024** | 🌐 Built first websites — HTML · CSS · Bootstrap · JavaScript |
+| **2024** | ⚙️ Learned Django and Node.js backend development |
+| **2024** | 🤖 Deep dived into AI — TensorFlow · PyTorch · Keras |
+| **2024** | 👁️ Explored Computer Vision — OpenCV · CNNs · Detection |
+| **2024** | 📊 Mastered Data Science — NumPy · Pandas · Matplotlib |
+| **2024** | 🐙 Started open-source contributions on GitHub |
+| **2024** | 🌍 Launched portfolio — shyamkishorsah.com.np |
+| **2025** | 🔭 YOLOv8 object detection and real-time CV projects |
+| **2025** | 🧬 Exploring LLMs · HuggingFace · Transformers |
+| **2025** | ☁️ Learning Docker · AWS · CI/CD · MLOps |
+| **2025** | 🤝 Building AI Agents with LangChain and RAG pipelines |
+| **2025** | 📡 Full Stack AI-powered web applications |
+| **2025** | 🔬 Pursuing AI Research Engineer path |
+| **2025 →** | ✨ **B.E. CSE ongoing — building and learning every day** |
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
 
 ---
 
-<!-- ══════════════════════════  DOMAINS  ══════════════════════════ -->
+<!-- ░░░░░░░░  SECTION 10 — DOMAINS  ░░░░░░░░ -->
 
 ## 🚀 &nbsp;Domains of Expertise
 
 <div align="center">
 
 <table>
-  <tr>
-    <td align="center" width="185">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="55" height="55" /><br/><br/>
-      <b>Artificial Intelligence</b><br/>
-      <sub>ML · DL · Neural Networks · LLMs</sub>
-    </td>
-    <td align="center" width="185">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="55" height="55" /><br/><br/>
-      <b>Computer Vision</b><br/>
-      <sub>YOLO · OpenCV · CNNs · Detection</sub>
-    </td>
-    <td align="center" width="185">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="55" height="55" /><br/><br/>
-      <b>Full Stack Dev</b><br/>
-      <sub>React · Django · Node · APIs</sub>
-    </td>
-    <td align="center" width="185">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="55" height="55" /><br/><br/>
-      <b>Cloud & DevOps</b><br/>
-      <sub>Docker · AWS · MLOps · CI/CD</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="185">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="55" height="55" /><br/><br/>
-      <b>AI Agents</b><br/>
-      <sub>LangChain · RAG · Transformers</sub>
-    </td>
-    <td align="center" width="185">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="55" height="55" /><br/><br/>
-      <b>Data Engineering</b><br/>
-      <sub>Pandas · SQL · ETL · Analytics</sub>
-    </td>
-    <td align="center" width="185">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" width="55" height="55" /><br/><br/>
-      <b>IoT & Embedded</b><br/>
-      <sub>Smart Systems · Sensors · AI Edge</sub>
-    </td>
-    <td align="center" width="185">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="55" height="55" /><br/><br/>
-      <b>Open Source</b><br/>
-      <sub>Contributions · Research · Tools</sub>
-    </td>
-  </tr>
+<tr>
+<td align="center" width="185">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="52" /><br/><br/>
+<b>Artificial Intelligence</b><br/>
+<sub>ML · DL · Neural Networks · LLMs</sub>
+</td>
+<td align="center" width="185">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="52" /><br/><br/>
+<b>Computer Vision</b><br/>
+<sub>YOLO · OpenCV · CNNs · Detection</sub>
+</td>
+<td align="center" width="185">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="52" /><br/><br/>
+<b>Full Stack Dev</b><br/>
+<sub>React · Django · Node · APIs</sub>
+</td>
+<td align="center" width="185">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="52" /><br/><br/>
+<b>Cloud & DevOps</b><br/>
+<sub>Docker · AWS · MLOps · CI/CD</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="185">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="52" /><br/><br/>
+<b>AI Agents</b><br/>
+<sub>LangChain · RAG · Transformers</sub>
+</td>
+<td align="center" width="185">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="52" /><br/><br/>
+<b>Data Engineering</b><br/>
+<sub>Pandas · SQL · ETL · Analytics</sub>
+</td>
+<td align="center" width="185">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" width="52" /><br/><br/>
+<b>IoT & Embedded</b><br/>
+<sub>Smart Systems · Sensors · AI Edge</sub>
+</td>
+<td align="center" width="185">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="52" /><br/><br/>
+<b>Open Source</b><br/>
+<sub>Contributions · Research · Tools</sub>
+</td>
+</tr>
 </table>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
-
----
-
-<!-- ══════════════════════════  ROADMAP  ══════════════════════════ -->
-
-## 🎯 &nbsp;Current Focus & Roadmap
-
-<div align="center">
-
-```
-  ╔══════════════════════╦══════════════════════╦══════════════════════╗
-  ║   🔭  Exploring      ║   📖  Learning       ║   🛠️  Building       ║
-  ╠══════════════════════╬══════════════════════╬══════════════════════╣
-  ║  LLMs & AI Agents    ║  MLOps & Deployment  ║  AI-Powered Web Apps ║
-  ║  Computer Vision     ║  AWS Cloud Arch.     ║  Smart IoT Systems   ║
-  ║  Generative AI       ║  Data Engineering    ║  Open Source Tools   ║
-  ║  Transformers / NLP  ║  Kubernetes & CI/CD  ║  Research → Code     ║
-  ║  RAG & Vector DBs    ║  LangChain & Agents  ║  ML Model APIs       ║
-  ╚══════════════════════╩══════════════════════╩══════════════════════╝
-```
 
 </div>
 
@@ -455,7 +408,27 @@ HuggingFace Ecosystem
 
 ---
 
-<!-- ══════════════════════════  DEVELOPER MINDSET  ══════════════════════════ -->
+<!-- ░░░░░░░░  SECTION 11 — ROADMAP  ░░░░░░░░ -->
+
+## 🎯 &nbsp;Current Focus & Roadmap
+
+<div align="center">
+
+| 🔭 Exploring | 📖 Learning | 🛠️ Building |
+|:---|:---|:---|
+| LLMs & AI Agents | MLOps & Model Deployment | AI-Powered Web Apps |
+| Computer Vision (YOLO) | AWS Cloud Architecture | Smart IoT Systems |
+| Generative AI | Data Engineering | Open Source Tools |
+| Transformers & NLP | Kubernetes & CI/CD | Research → Code |
+| RAG & Vector Databases | LangChain & AI Agents | ML Model APIs |
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
+
+---
+
+<!-- ░░░░░░░░  SECTION 12 — DEVELOPER MINDSET  ░░░░░░░░ -->
 
 ## 💡 &nbsp;Developer Mindset
 
@@ -469,10 +442,10 @@ HuggingFace Ecosystem
 # ╚══════════════════════════════════════════════════════════════╝
 
 class Developer:
-    name     = "Shyam Kishor Sah"
-    base     = "Nepal 🇳🇵"
-    mission  = "Turning research into real-world impact"
-    fuel     = "Coffee + Late-night debugging ☕🌙"
+    name    = "Shyam Kishor Sah"
+    base    = "Nepal 🇳🇵"
+    mission = "Turning research into real-world impact"
+    fuel    = "Coffee + Late-night debugging ☕🌙"
 
     skills = {
         "AI/ML"  : ["PyTorch", "TensorFlow", "YOLOv8", "LLMs", "RAG"],
@@ -484,11 +457,11 @@ class Developer:
     @staticmethod
     def daily_loop():
         while True:
-            read_papers()         # Stay at the frontier
-            write_code()          # Build real things
-            break_things()        # Fail fast & learn
-            fix_and_improve()     # Iterate relentlessly
-            share_with_world()    # Give back 🌍
+            read_papers()      # Stay at the frontier
+            write_code()       # Build real things
+            break_things()     # Fail fast & learn
+            fix_and_improve()  # Iterate relentlessly
+            share_with_world() # Give back 🌍
 
     quote = '"The best way to predict the future is to invent it." — Alan Kay'
 
@@ -498,54 +471,11 @@ me.daily_loop()
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2D1B69,50:7C3AED,100:2D1B69&height=3" width="100%" />
-
----
-
-<!-- ══════════════════════════  LET'S COLLABORATE  ══════════════════════════ -->
-
-## 🤝 &nbsp;Let's Collaborate
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="220">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" /><br/><br/>
-<b>AI/ML Projects</b><br/>
-<sub>Vision · NLP · LLMs · Research</sub>
-</td>
-<td align="center" width="220">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" /><br/><br/>
-<b>Web Applications</b><br/>
-<sub>Full Stack · APIs · SaaS Tools</sub>
-</td>
-<td align="center" width="220">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" /><br/><br/>
-<b>Open Source</b><br/>
-<sub>PRs · Issues · Maintainership</sub>
-</td>
-<td align="center" width="220">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="40" height="40" /><br/><br/>
-<b>Research & Writing</b><br/>
-<sub>Papers · Blogs · Tutorials</sub>
-</td>
-</tr>
-</table>
-
-<br/>
-
-<img src="https://img.shields.io/badge/DM%20me%20on%20LinkedIn-Let's%20talk%20AI-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0221" />&nbsp;
-<img src="https://img.shields.io/badge/Email%20me-Collaboration%20%26%20Research-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D0221" />&nbsp;
-<img src="https://img.shields.io/badge/Portfolio-See%20My%20Work-A78BFA?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=0D0221" />
-
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:A78BFA,100:7C3AED&height=3" width="100%" />
 
 ---
 
-<!-- ══════════════════════════  QUICK FACTS  ══════════════════════════ -->
+<!-- ░░░░░░░░  SECTION 13 — QUICK FACTS  ░░░░░░░░ -->
 
 ## ⚡ &nbsp;Quick Facts
 
@@ -571,7 +501,7 @@ me.daily_loop()
 | ☕ | Fuel: coffee + late-night debug sessions |
 | 🕹️ | Side quests: hackathons · open source |
 | 🏆 | Goal: AI Research Engineer |
-| 📸 | Journey on [YouTube](https://www.youtube.com/@shyamkishorsah789) |
+| 📸 | Journey on [YouTube @shyamkishorsah789](https://www.youtube.com/@shyamkishorsah789) |
 | 🌐 | Speaks: Nepali 🇳🇵 · Hindi · English |
 
 </td>
@@ -584,7 +514,48 @@ me.daily_loop()
 
 ---
 
-<!-- ══════════════════════════  FOOTER  ══════════════════════════ -->
+<!-- ░░░░░░░░  SECTION 14 — LET'S COLLABORATE  ░░░░░░░░ -->
+
+## 🤝 &nbsp;Let's Collaborate
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="215">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" /><br/><br/>
+<b>AI/ML Projects</b><br/>
+<sub>Vision · NLP · LLMs · Research</sub>
+</td>
+<td align="center" width="215">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" /><br/><br/>
+<b>Web Applications</b><br/>
+<sub>Full Stack · APIs · SaaS Tools</sub>
+</td>
+<td align="center" width="215">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" /><br/><br/>
+<b>Open Source</b><br/>
+<sub>PRs · Issues · Maintainership</sub>
+</td>
+<td align="center" width="215">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="40" /><br/><br/>
+<b>Research & Writing</b><br/>
+<sub>Papers · Blogs · Tutorials</sub>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/shyam-kishor-sah-614605356/"><img src="https://img.shields.io/badge/DM%20on%20LinkedIn-Let's%20talk%20AI-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0221" /></a>&nbsp;
+<a href="https://shyamkishorsah.com.np/"><img src="https://img.shields.io/badge/Portfolio-See%20My%20Work-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=0D0221" /></a>&nbsp;
+<a href="https://www.youtube.com/@shyamkishorsah789"><img src="https://img.shields.io/badge/YouTube-Watch%20My%20Journey-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D0221" /></a>
+
+</div>
+
+---
+
+<!-- ░░░░░░░░  SECTION 15 — FOOTER  ░░░░░░░░ -->
 
 <div align="center">
 
