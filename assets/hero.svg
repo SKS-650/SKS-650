@@ -10,36 +10,36 @@
       .wC { animation: waveC 6s ease-in-out infinite alternate; }
 
       @keyframes waveA {
-        0%   { d: path("M0,220 C240,170 480,260 720,210 C960,160 1200,250 1440,220 L1440,300 L0,300 Z"); }
-        33%  { d: path("M0,200 C240,250 480,180 720,240 C960,280 1200,190 1440,210 L1440,300 L0,300 Z"); }
-        66%  { d: path("M0,240 C240,190 480,270 720,200 C960,150 1200,260 1440,230 L1440,300 L0,300 Z"); }
-        100% { d: path("M0,210 C240,260 480,190 720,250 C960,290 1200,200 1440,220 L1440,300 L0,300 Z"); }
+        0%   { d: path("M0,250 C240,205 480,275 720,240 C960,205 1200,270 1440,250 L1440,300 L0,300 Z"); }
+        33%  { d: path("M0,235 C240,268 480,215 720,260 C960,285 1200,220 1440,245 L1440,300 L0,300 Z"); }
+        66%  { d: path("M0,265 C240,228 480,278 720,232 C960,198 1200,272 1440,255 L1440,300 L0,300 Z"); }
+        100% { d: path("M0,245 C240,275 480,222 720,268 C960,288 1200,230 1440,250 L1440,300 L0,300 Z"); }
       }
       @keyframes waveB {
-        0%   { d: path("M0,245 C360,210 720,270 1080,235 C1260,218 1440,255 1440,245 L1440,300 L0,300 Z"); }
-        50%  { d: path("M0,260 C360,235 720,255 1080,265 C1260,270 1440,245 1440,260 L1440,300 L0,300 Z"); }
-        100% { d: path("M0,235 C360,260 720,240 1080,255 C1260,265 1440,240 1440,235 L1440,300 L0,300 Z"); }
+        0%   { d: path("M0,268 C360,248 720,278 1080,260 C1260,252 1440,272 1440,268 L1440,300 L0,300 Z"); }
+        50%  { d: path("M0,275 C360,260 720,272 1080,278 C1260,282 1440,265 1440,275 L1440,300 L0,300 Z"); }
+        100% { d: path("M0,260 C360,278 720,258 1080,272 C1260,280 1440,258 1440,260 L1440,300 L0,300 Z"); }
       }
       @keyframes waveC {
-        0%   { d: path("M0,265 C180,255 360,275 540,260 C720,248 900,270 1080,258 C1260,248 1440,268 1440,265 L1440,300 L0,300 Z"); }
-        100% { d: path("M0,258 C180,270 360,250 540,268 C720,275 900,255 1080,268 C1260,275 1440,255 1440,258 L1440,300 L0,300 Z"); }
+        0%   { d: path("M0,282 C180,275 360,286 540,278 C720,272 900,284 1080,276 C1260,270 1440,284 1440,282 L1440,300 L0,300 Z"); }
+        100% { d: path("M0,276 C180,284 360,272 540,282 C720,286 900,274 1080,282 C1260,286 1440,272 1440,276 L1440,300 L0,300 Z"); }
       }
 
       /* Name text animations */
       .name-text {
-        font-family: 'Segoe UI', Arial, sans-serif;
-        font-size: 110px;
+        font-family: Arial, 'Helvetica Neue', sans-serif;
+        font-size: 155px;
         font-weight: 900;
-        letter-spacing: 0px;
-        fill: #FFFFFF;
+        letter-spacing: 8px;
+        fill: url(#nameGrad);
         animation: namePulse 4s ease-in-out infinite alternate;
         filter: url(#glow);
       }
       .name-sub {
-        font-family: 'Segoe UI', Arial, sans-serif;
-        font-size: 22px;
+        font-family: Arial, 'Helvetica Neue', sans-serif;
+        font-size: 24px;
         font-weight: 400;
-        letter-spacing: 5px;
+        letter-spacing: 8px;
         fill: #C4B5FD;
         animation: subFade 4s ease-in-out infinite alternate-reverse;
       }
@@ -92,30 +92,27 @@
   <rect class="bg" width="1440" height="300"/>
 
   <!-- Subtle radial glow behind text -->
-  <ellipse cx="720" cy="140" rx="680" ry="110" fill="#2D1B69" opacity="0.20"/>
+  <ellipse cx="720" cy="145" rx="700" ry="130" fill="#2D1B69" opacity="0.18"/>
 
-  <!-- Name text — textLength forces it to 90% of 1440px = 1296px wide -->
+  <!-- Name text — font-size 155px + letter-spacing 8px fills ~90% at 1440px wide -->
   <text
-    x="720" y="140"
+    x="720" y="145"
     text-anchor="middle"
     dominant-baseline="middle"
-    textLength="1296"
-    lengthAdjust="spacingAndGlyphs"
-    class="name-text"
-    fill="url(#nameGrad)">Shyam Kishor Sah</text>
+    class="name-text">Shyam Kishor Sah</text>
 
   <!-- Subtitle -->
   <text
-    x="720" y="210"
+    x="720" y="230"
     text-anchor="middle"
     dominant-baseline="middle"
     class="name-sub">AI ENGINEER  ·  FULL STACK DEV  ·  NEPAL 🇳🇵</text>
 
   <!-- Animated wave layers (over text at bottom) -->
   <path class="wA" fill="url(#gA)"
-        d="M0,220 C240,170 480,260 720,210 C960,160 1200,250 1440,220 L1440,300 L0,300 Z"/>
+        d="M0,250 C240,205 480,275 720,240 C960,205 1200,270 1440,250 L1440,300 L0,300 Z"/>
   <path class="wB" fill="url(#gB)"
-        d="M0,245 C360,210 720,270 1080,235 C1260,218 1440,255 1440,245 L1440,300 L0,300 Z"/>
+        d="M0,268 C360,248 720,278 1080,260 C1260,252 1440,272 1440,268 L1440,300 L0,300 Z"/>
   <path class="wC" fill="url(#gC)"
-        d="M0,265 C180,255 360,275 540,260 C720,248 900,270 1080,258 C1260,248 1440,268 1440,265 L1440,300 L0,300 Z"/>
+        d="M0,282 C180,275 360,286 540,278 C720,272 900,284 1080,276 C1260,270 1440,284 1440,282 L1440,300 L0,300 Z"/>
 </svg>
