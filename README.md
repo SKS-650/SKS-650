@@ -47,7 +47,7 @@
 </div>
 
 <!-- ①  type=waving  h=90  dark→purple  forward — unique shape+color combo -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,40:2D1B69,70:5B21B6,100:7C3AED&height=90&section=footer" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave1.svg" width="100%" />
 
 ---
 
@@ -99,7 +99,7 @@
 </div>
 
 <!-- ②  type=egg  h=100  purple→light  forward mountains — unique: egg forward tall -->
-<img src="https://capsule-render.vercel.app/api?type=egg&color=0:160637,20:2D1B69,45:4C1D95,70:7C3AED,100:A78BFA&height=100" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave3.svg" width="100%" />
 
 ---
 
@@ -159,7 +159,7 @@ HuggingFace Ecosystem
 </div>
 
 <!-- ③  type=cylinder  h=90  light→dark  reversed — unique: cylinder shape reversed -->
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:A78BFA,33:7C3AED,66:4C1D95,100:1E0A4E&height=90&reversal=true" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave2.svg" width="100%" />
 
 ---
 
@@ -219,7 +219,7 @@ HuggingFace Ecosystem
 </div>
 
 <!-- ④  type=rounded  h=110  void→bloom — unique: rounded arch tall -->
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0D0221,25:1E0A4E,55:3D2080,80:6D28D9,100:A78BFA&height=110" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave5.svg" width="100%" />
 
 ---
 
@@ -245,7 +245,7 @@ HuggingFace Ecosystem
 </div>
 
 <!-- ⑤  type=waving  h=100  reversal=true  purple→deep — unique: waving reversed taller -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,40:5B21B6,70:2D1B69,100:0D0221&height=100&section=footer&reversal=true" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave4.svg" width="100%" />
 
 ---
 
@@ -266,7 +266,7 @@ HuggingFace Ecosystem
 </div>
 
 <!-- ⑥  type=egg  h=90  reversed  light→void — unique: egg reversed -->
-<img src="https://capsule-render.vercel.app/api?type=egg&color=0:A78BFA,25:7C3AED,55:4C1D95,80:1E0A4E,100:0D0221&height=90&reversal=true" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave6.svg" width="100%" />
 
 ---
 
@@ -291,7 +291,7 @@ HuggingFace Ecosystem
 </div>
 
 <!-- ⑦  type=slice  h=80  deep diagonal — unique: slice shape different color -->
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0D0221,40:2D1B69,70:6D28D9,100:A78BFA&height=80" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave7.svg" width="100%" />
 
 ---
 
@@ -310,7 +310,7 @@ HuggingFace Ecosystem
 </div>
 
 <!-- ⑧  type=soft  h=55  dark gradient — unique: soft slope subtle -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D0221,50:2D1B69,100:7C3AED&height=55" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave1.svg" width="100%" />
 
 ---
 
@@ -351,7 +351,7 @@ HuggingFace Ecosystem
 </div>
 
 <!-- ⑨  type=cylinder  h=85  forward dark→bright — unique: cylinder forward different stops -->
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0D0221,25:1E0A4E,50:3D2080,75:6D28D9,100:A78BFA&height=85" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave2.svg" width="100%" />
 
 ---
 
@@ -411,7 +411,7 @@ HuggingFace Ecosystem
 </div>
 
 <!-- ⑩  type=waving  h=110  bright→deep  forward — unique: waving tall bright crest -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,30:7C3AED,60:4C1D95,100:0D0221&height=110&section=footer" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave3.svg" width="100%" />
 
 ---
 
@@ -432,7 +432,7 @@ HuggingFace Ecosystem
 </div>
 
 <!-- ⑪  type=egg  h=120  tall forward deep — unique: egg tallest version -->
-<img src="https://capsule-render.vercel.app/api?type=egg&color=0:0D0221,20:1E0A4E,45:3D2080,70:6D28D9,100:A78BFA&height=120" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave5.svg" width="100%" />
 
 ---
 
@@ -480,7 +480,7 @@ me.daily_loop()
 </div>
 
 <!-- ⑫  type=slice  h=80  reversed diagonal — unique: slice reversed different color -->
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:C4B5FD,33:8B5CF6,66:5B21B6,100:0D0221&height=80&reversal=false" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave4.svg" width="100%" />
 
 ---
 
@@ -520,7 +520,7 @@ me.daily_loop()
 </div>
 
 <!-- ⑬  type=soft  h=65  reversed bright→void — unique: soft reversed -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:A78BFA,40:5B21B6,80:1E0A4E,100:000000&height=65&reversal=true" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave6.svg" width="100%" />
 
 ---
 
@@ -564,7 +564,7 @@ me.daily_loop()
 </div>
 
 <!-- ⑭  type=rounded  h=100  reversed arch — unique: rounded reversed -->
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:A78BFA,25:7C3AED,55:4C1D95,80:1E0A4E,100:000000&height=100&reversal=true" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave7.svg" width="100%" />
 
 ---
 
@@ -588,8 +588,8 @@ me.daily_loop()
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=egg&color=0:0D0221,30:2D1B69,60:5B21B6,100:7C3AED&height=55" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave3.svg" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:0D0221,70:160637,100:2D1B69&height=80&section=footer" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave1.svg" width="100%" />
 
 </div>

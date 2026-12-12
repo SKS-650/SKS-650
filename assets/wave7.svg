@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 95" preserveAspectRatio="none" width="1440" height="95">
+  <defs>
+    <style>
+      .w7a { animation: wv7a 12s ease-in-out infinite alternate; }
+      .w7b { animation: wv7b 8s  ease-in-out infinite alternate-reverse; }
+      .w7c { animation: wv7c 5s  ease-in-out infinite alternate; }
+      @keyframes wv7a {
+        0%   { d: path("M0,55 C360,15 720,85 1080,40 C1260,20 1440,70 1440,55 L1440,95 L0,95 Z"); }
+        50%  { d: path("M0,25 C360,75 720,10 1080,80 C1260,95 1440,15 1440,25 L1440,95 L0,95 Z"); }
+        100% { d: path("M0,75 C360,35 720,95 1080,20 C1260,0  1440,80 1440,75 L1440,95 L0,95 Z"); }
+      }
+      @keyframes wv7b {
+        0%   { d: path("M0,40 C240,70 480,15 720,60 C960,90 1200,20 1440,40 L1440,95 L0,95 Z"); }
+        100% { d: path("M0,70 C240,20 480,85 720,10 C960,0   1200,80 1440,70 L1440,95 L0,95 Z"); }
+      }
+      @keyframes wv7c {
+        0%   { d: path("M0,80 C180,55 360,90 540,65 C720,45 900,85 1080,55 C1260,30 1440,80 1440,80 L1440,95 L0,95 Z"); }
+        100% { d: path("M0,55 C180,85 360,45 540,90 C720,95 900,50 1080,85 C1260,95 1440,45 1440,55 L1440,95 L0,95 Z"); }
+      }
+    </style>
+    <linearGradient id="g7a" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#C4B5FD"/>
+      <stop offset="30%"  stop-color="#8B5CF6"/>
+      <stop offset="60%"  stop-color="#5B21B6"/>
+      <stop offset="100%" stop-color="#1E0A4E"/>
+    </linearGradient>
+    <linearGradient id="g7b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#7C3AED" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#2D1B69" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="g7c" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#A78BFA" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#4C1D95" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <path class="w7a" fill="url(#g7a)"
+        d="M0,55 C360,15 720,85 1080,40 C1260,20 1440,70 1440,55 L1440,95 L0,95 Z"/>
+  <path class="w7b" fill="url(#g7b)"
+        d="M0,40 C240,70 480,15 720,60 C960,90 1200,20 1440,40 L1440,95 L0,95 Z"/>
+  <path class="w7c" fill="url(#g7c)"
+        d="M0,80 C180,55 360,90 540,65 C720,45 900,85 1080,55 C1260,30 1440,80 1440,80 L1440,95 L0,95 Z"/>
+</svg>

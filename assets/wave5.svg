@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 110" preserveAspectRatio="none" width="1440" height="110">
+  <defs>
+    <style>
+      .w5a { animation: wv5a 10s ease-in-out infinite alternate; }
+      .w5b { animation: wv5b 7s  ease-in-out infinite alternate-reverse; }
+      .w5c { animation: wv5c 13s ease-in-out infinite alternate; }
+      @keyframes wv5a {
+        0%   { d: path("M0,70 C480,20 960,100 1440,70 L1440,110 L0,110 Z"); }
+        50%  { d: path("M0,30 C480,100 960,10  1440,30 L1440,110 L0,110 Z"); }
+        100% { d: path("M0,90 C480,30 960,110 1440,90 L1440,110 L0,110 Z"); }
+      }
+      @keyframes wv5b {
+        0%   { d: path("M0,55 C360,10 720,100 1080,45 C1260,15 1440,80 1440,55 L1440,110 L0,110 Z"); }
+        100% { d: path("M0,80 C360,110 720,20  1080,90 C1260,110 1440,30 1440,80 L1440,110 L0,110 Z"); }
+      }
+      @keyframes wv5c {
+        0%   { d: path("M0,95 C240,70 480,110 720,80 C960,55 1200,100 1440,95 L1440,110 L0,110 Z"); }
+        100% { d: path("M0,65 C240,100 480,50  720,105 C960,110 1200,60 1440,65 L1440,110 L0,110 Z"); }
+      }
+    </style>
+    <linearGradient id="g5a" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#2D1B69"/>
+      <stop offset="50%"  stop-color="#5B21B6"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="g5b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#7C3AED" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="g5c" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#A78BFA" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <path class="w5a" fill="url(#g5a)"
+        d="M0,70 C480,20 960,100 1440,70 L1440,110 L0,110 Z"/>
+  <path class="w5b" fill="url(#g5b)"
+        d="M0,55 C360,10 720,100 1080,45 C1260,15 1440,80 1440,55 L1440,110 L0,110 Z"/>
+  <path class="w5c" fill="url(#g5c)"
+        d="M0,95 C240,70 480,110 720,80 C960,55 1200,100 1440,95 L1440,110 L0,110 Z"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 90" preserveAspectRatio="none" width="1440" height="90">
+  <defs>
+    <style>
+      .w1a { animation: wave1 6s ease-in-out infinite alternate; }
+      .w1b { animation: wave1 9s ease-in-out infinite alternate-reverse; }
+      @keyframes wave1 {
+        0%   { d: path("M0,45 C240,10 480,80 720,45 C960,10 1200,80 1440,45 L1440,90 L0,90 Z"); }
+        25%  { d: path("M0,55 C240,20 480,70 720,35 C960,0  1200,90 1440,55 L1440,90 L0,90 Z"); }
+        50%  { d: path("M0,30 C240,70 480,10 720,60 C960,90 1200,20 1440,30 L1440,90 L0,90 Z"); }
+        75%  { d: path("M0,60 C240,30 480,85 720,40 C960,15 1200,70 1440,50 L1440,90 L0,90 Z"); }
+        100% { d: path("M0,45 C240,80 480,15 720,55 C960,80 1200,10 1440,45 L1440,90 L0,90 Z"); }
+      }
+    </style>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#0D0221"/>
+      <stop offset="35%"  stop-color="#2D1B69"/>
+      <stop offset="65%"  stop-color="#5B21B6"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="g1b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#7C3AED" stop-opacity="0.5"/>
+      <stop offset="50%"  stop-color="#A78BFA" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <path class="w1a" fill="url(#g1)"
+        d="M0,45 C240,10 480,80 720,45 C960,10 1200,80 1440,45 L1440,90 L0,90 Z"/>
+  <path class="w1b" fill="url(#g1b)"
+        d="M0,55 C240,20 480,70 720,35 C960,0 1200,90 1440,55 L1440,90 L0,90 Z"/>
+</svg>
