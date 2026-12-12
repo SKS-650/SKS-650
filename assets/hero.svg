@@ -28,9 +28,9 @@
       /* Name text animations */
       .name-text {
         font-family: Arial, 'Helvetica Neue', sans-serif;
-        font-size: 120px;
+        font-size: 112px;
         font-weight: 900;
-        letter-spacing: 10px;
+        letter-spacing: 4px;
         fill: url(#nameGrad);
         animation: namePulse 4s ease-in-out infinite alternate;
         filter: url(#glow);
@@ -91,9 +91,10 @@
   <!-- Dark background -->
   <rect class="bg" width="1440" height="300"/>
 
-  <!-- Subtle radial glow behind text -->
-  <ellipse cx="720" cy="145" rx="700" ry="130" fill="#2D1B69" opacity="0.55"/>
-  <ellipse cx="720" cy="145" rx="650" ry="105" fill="#1E0A4E" opacity="0.40"/>
+  <!-- Oval background — wider than text with generous horizontal padding -->
+  <ellipse cx="720" cy="142" rx="680" ry="118" fill="#1E0A4E" opacity="0.92"/>
+  <ellipse cx="720" cy="142" rx="680" ry="118" fill="none" stroke="#5B21B6" stroke-width="2" opacity="0.6"/>
+  <ellipse cx="720" cy="142" rx="640" ry="96"  fill="#2D1B69" opacity="0.55"/>
 
   <!-- Name text — font-size 155px + letter-spacing 8px fills ~90% at 1440px wide -->
   <text
