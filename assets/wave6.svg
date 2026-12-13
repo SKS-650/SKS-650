@@ -1,34 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 85" preserveAspectRatio="none" width="1440" height="85">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 160" preserveAspectRatio="none" width="1440" height="160">
   <defs>
     <style>
-      .w6  { animation: wv6  9s ease-in-out infinite alternate; }
+      .w6a { animation: wv6a 9s ease-in-out infinite alternate; }
       .w6b { animation: wv6b 6s ease-in-out infinite alternate-reverse; }
-      @keyframes wv6 {
-        0%   { d: path("M0,50 C200,20 400,70 600,35 C800,5  1000,65 1200,30 C1320,10 1440,55 1440,50 L1440,85 L0,85 Z"); }
-        33%  { d: path("M0,20 C200,60 400,10 600,65 C800,80 1000,15 1200,70 C1320,85 1440,20 1440,20 L1440,85 L0,85 Z"); }
-        66%  { d: path("M0,65 C200,30 400,80 600,15 C800,0  1000,75 1200,10 C1320,0  1440,65 1440,65 L1440,85 L0,85 Z"); }
-        100% { d: path("M0,35 C200,75 400,20 600,80 C800,85 1000,25 1200,75 C1320,85 1440,30 1440,35 L1440,85 L0,85 Z"); }
+      .w6c { animation: wv6c 12s ease-in-out infinite alternate; }
+
+      @keyframes wv6a {
+        0%   { d: path("M0,80  C180,20  360,120 540,60  C720,10  900,110 1080,55  C1260,10  1440,90  1440,80  L1440,160 L0,160 Z"); }
+        33%  { d: path("M0,50  C180,110 360,30  540,100 C720,140 900,30  1080,100 C1260,140 1440,50  1440,50  L1440,160 L0,160 Z"); }
+        66%  { d: path("M0,100 C180,40  360,130 540,50  C720,20  900,120 1080,45  C1260,20  1440,100 1440,100 L1440,160 L0,160 Z"); }
+        100% { d: path("M0,60  C180,130 360,40  540,120 C720,150 900,40  1080,115 C1260,150 1440,55  1440,60  L1440,160 L0,160 Z"); }
       }
       @keyframes wv6b {
-        0%   { d: path("M0,60 C300,25 600,80 900,30 C1050,10 1250,70 1440,60 L1440,85 L0,85 Z"); }
-        50%  { d: path("M0,25 C300,70 600,15 900,75 C1050,85 1250,10 1440,25 L1440,85 L0,85 Z"); }
-        100% { d: path("M0,75 C300,40 600,80 900,20 C1050,0  1250,80 1440,75 L1440,85 L0,85 Z"); }
+        0%   { d: path("M0,105 C240,65  480,130 720,85  C960,50  1200,120 1440,105 L1440,160 L0,160 Z"); }
+        50%  { d: path("M0,75  C240,120 480,60  720,120 C960,145 1200,65  1440,75  L1440,160 L0,160 Z"); }
+        100% { d: path("M0,120 C240,80  480,145 720,75  C960,45  1200,135 1440,120 L1440,160 L0,160 Z"); }
+      }
+      @keyframes wv6c {
+        0%   { d: path("M0,130 C360,105 720,145 1080,118 C1260,108 1440,135 1440,130 L1440,160 L0,160 Z"); }
+        50%  { d: path("M0,118 C360,140 720,110 1080,138 C1260,148 1440,118 1440,118 L1440,160 L0,160 Z"); }
+        100% { d: path("M0,140 C360,115 720,148 1080,122 C1260,112 1440,142 1440,140 L1440,160 L0,160 Z"); }
       }
     </style>
-    <linearGradient id="g6" x1="0%" y1="0%" x2="100%" y2="0%">
+
+    <linearGradient id="g6a" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%"   stop-color="#1E0A4E"/>
-      <stop offset="33%"  stop-color="#3D2080"/>
-      <stop offset="66%"  stop-color="#6D28D9"/>
+      <stop offset="25%"  stop-color="#2D1B69"/>
+      <stop offset="55%"  stop-color="#5B21B6"/>
+      <stop offset="80%"  stop-color="#7C3AED"/>
       <stop offset="100%" stop-color="#A78BFA"/>
     </linearGradient>
     <linearGradient id="g6b" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%"   stop-color="#8B5CF6" stop-opacity="0.4"/>
-      <stop offset="50%"  stop-color="#C4B5FD" stop-opacity="0.2"/>
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.4"/>
+      <stop offset="0%"   stop-color="#7C3AED" stop-opacity="0.70"/>
+      <stop offset="50%"  stop-color="#A78BFA" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.70"/>
+    </linearGradient>
+    <linearGradient id="g6c" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#A78BFA" stop-opacity="0.45"/>
+      <stop offset="50%"  stop-color="#C4B5FD" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.45"/>
     </linearGradient>
   </defs>
-  <path class="w6"  fill="url(#g6)"
-        d="M0,50 C200,20 400,70 600,35 C800,5 1000,65 1200,30 C1320,10 1440,55 1440,50 L1440,85 L0,85 Z"/>
+
+  <path class="w6a" fill="url(#g6a)"
+        d="M0,80  C180,20  360,120 540,60  C720,10  900,110 1080,55  C1260,10  1440,90  1440,80  L1440,160 L0,160 Z"/>
   <path class="w6b" fill="url(#g6b)"
-        d="M0,60 C300,25 600,80 900,30 C1050,10 1250,70 1440,60 L1440,85 L0,85 Z"/>
+        d="M0,105 C240,65  480,130 720,85  C960,50  1200,120 1440,105 L1440,160 L0,160 Z"/>
+  <path class="w6c" fill="url(#g6c)"
+        d="M0,130 C360,105 720,145 1080,118 C1260,108 1440,135 1440,130 L1440,160 L0,160 Z"/>
 </svg>
