@@ -293,14 +293,11 @@ HuggingFace Ecosystem
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2800&pause=900&color=00FFFF&background=00000000&center=true&vCenter=true&width=700&height=35&lines=Rocket+shooting+through+my+contributions...;%5B+SPACE+SHOOTER+MODE+%5D;Destroying+contribution+cells+one+by+one!" alt="Space Shooter Label" />
-
-<br/>
-
+<!-- galaga contribution graph — fighter ship shoots your contribution cells -->
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-  <img alt="Space Shooter Contribution Graph" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/galaga-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/galaga-contribution-graph.svg" />
+  <img alt="Galaga Space Shooter Contribution Graph" src="https://raw.githubusercontent.com/SKS-650/SKS-650/output/galaga-contribution-graph-dark.svg" width="100%" />
 </picture>
 
 </div>

@@ -1,26 +1,30 @@
-name: Generate Snake & Space Shooter
+name: Generate Arcade Contribution Graphs
 
 on:
   schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
+    - cron: '0 0 * * *'   # every day at midnight UTC
+  workflow_dispatch:        # manual trigger from Actions tab
+  push:
+    branches:
+      - main
 
 jobs:
   generate:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
 
     steps:
-      - name: Generate snake SVGs
-        uses: Platane/snk@v3
+      - name: Generate arcade contribution SVGs
+        uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: SKS-650
-          outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=00FFFF&color_dots=#0D0221,#1E0A4E,#4C1D95,#7C3AED,#A78BFA&color_empty=#161b22
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=00FFFF&color_dots=#0D0221,#1E0A4E,#4C1D95,#7C3AED,#A78BFA&color_empty=#0D0221
+          games: 'galaga,snake'
+          hide_month_labels: 'false'
 
-      - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v3
+      - name: Push SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
