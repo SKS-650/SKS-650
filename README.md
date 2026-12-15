@@ -287,28 +287,25 @@ HuggingFace Ecosystem
 
 ---
 
-<!-- ░░░  §8 · SNAKE & SPACE SHOOTER  ░░░ -->
+<!-- ░░░  §8 · SPACE SHOOTER  ░░░ -->
 
 ## 🚀 &nbsp;Space Shooter — Contribution Graph
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=14&duration=3000&pause=1000&color=00FFFF&background=00000000&center=true&vCenter=true&width=600&height=30&lines=🚀+Rocket+shooting+through+my+contributions...;%5B+SPACE+SHOOTER+MODE+%5D+%E2%96%A0+%E2%96%A0+%E2%96%A0+%E2%96%A0+%E2%96%A0+%E2%96%A0+%E2%96%A0;Destroying+contribution+cells+one+by+one+🔫" alt="Space Shooter Label" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2800&pause=900&color=00FFFF&background=00000000&center=true&vCenter=true&width=700&height=35&lines=Rocket+shooting+through+my+contributions...;%5B+SPACE+SHOOTER+MODE+%5D;Destroying+contribution+cells+one+by+one!" alt="Space Shooter Label" />
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/github-contribution-grid-snake.svg" />
-  <img alt="Space Shooter Contribution Graph" src="https://raw.githubusercontent.com/SKS-650/SKS-650/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+  <img alt="Space Shooter Contribution Graph" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
 </div>
 
 <img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave2.svg" width="100%" />
-
-<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave2.svg" width="100%" />
-
 ---
 
 <!-- ░░░  §9 · MY JOURNEY  ░░░ -->
