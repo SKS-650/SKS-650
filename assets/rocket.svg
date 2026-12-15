@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMid meet" width="1440" height="220">
+<defs>
+<style>
+  /* ── BACKGROUND ── */
+  .bg { fill: #0D0221; }
+
+  /* ── STARS ── */
+  .s1 { animation: twinkle1 2.1s ease-in-out infinite alternate; }
+  .s2 { animation: twinkle2 1.6s ease-in-out infinite alternate; }
+  .s3 { animation: twinkle3 2.8s ease-in-out infinite alternate; }
+  .s4 { animation: twinkle4 1.3s ease-in-out infinite alternate; }
+  .s5 { animation: twinkle5 3.2s ease-in-out infinite alternate; }
+  @keyframes twinkle1 { 0%{opacity:0.2} 100%{opacity:1.0} }
+  @keyframes twinkle2 { 0%{opacity:0.8} 100%{opacity:0.1} }
+  @keyframes twinkle3 { 0%{opacity:0.5} 100%{opacity:1.0} }
+  @keyframes twinkle4 { 0%{opacity:1.0} 100%{opacity:0.2} }
+  @keyframes twinkle5 { 0%{opacity:0.3} 100%{opacity:0.9} }
+
+  /* ── ROCKET FLIGHT ── */
+  .rocket { animation: fly 5s ease-in-out infinite alternate; }
+  @keyframes fly {
+    0%   { transform: translate(0px,   0px) rotate(-3deg); }
+    25%  { transform: translate(80px, -18px) rotate(2deg);  }
+    50%  { transform: translate(160px, 8px) rotate(-2deg);  }
+    75%  { transform: translate(240px,-12px) rotate(3deg);  }
+    100% { transform: translate(320px,  5px) rotate(-1deg); }
+  }
+
+  /* ── ROCKET FLAME ── */
+  .flame { animation: burn 0.15s ease-in-out infinite alternate; }
+  @keyframes burn {
+    0%   { transform: scaleX(1.0) scaleY(1.0); opacity:1.0; }
+    100% { transform: scaleX(1.4) scaleY(0.8); opacity:0.7; }
+  }
+
+  /* ── LASER BEAMS ── */
+  .laser1 { animation: shoot1 5s ease-in-out infinite alternate; }
+  .laser2 { animation: shoot2 5s ease-in-out infinite alternate; }
+  @keyframes shoot1 {
+    0%   { transform: translateX(0px);   opacity:1; }
+    80%  { transform: translateX(900px); opacity:1; }
+    100% { transform: translateX(1000px);opacity:0; }
+  }
+  @keyframes shoot2 {
+    0%   { transform: translateX(0px);   opacity:0.7; }
+    80%  { transform: translateX(950px); opacity:0.7; }
+    100% { transform: translateX(1050px);opacity:0;   }
+  }
+
+  /* ── EXHAUST PARTICLES ── */
+  .exhaust { animation: drift 5s ease-in-out infinite alternate; }
+  @keyframes drift {
+    0%   { transform: translateX(0px);  opacity:0.9; }
+    100% { transform: translateX(-280px); opacity:0;  }
+  }
+
+  /* ── PLANET ORBIT ── */
+  .planet { animation: orbit 12s linear infinite; transform-origin: 1200px 110px; }
+  @keyframes orbit {
+    0%   { transform: rotate(0deg)   translateX(55px) rotate(0deg);   }
+    100% { transform: rotate(360deg) translateX(55px) rotate(-360deg); }
+  }
+
+  /* ── COMET ── */
+  .comet { animation: comet 7s ease-in-out infinite; }
+  @keyframes comet {
+    0%   { transform: translate(1440px, 20px);  opacity:0;   }
+    5%   { opacity:1; }
+    95%  { opacity:1; }
+    100% { transform: translate(-100px, 180px); opacity:0;   }
+  }
+</style>
+</defs>
+
+<!-- Background -->
+<rect class="bg" width="1440" height="220"/>
+
+<!-- ── STARS (scattered twinkling dots) ── -->
+<!-- s1 group -->
+<g class="s1">
+  <circle cx="45"  cy="22"  r="1.5" fill="#C4B5FD"/>
+  <circle cx="310" cy="55"  r="1"   fill="#ffffff"/>
+  <circle cx="680" cy="18"  r="1.5" fill="#A78BFA"/>
+  <circle cx="990" cy="40"  r="1"   fill="#C4B5FD"/>
+  <circle cx="1300" cy="25" r="1.5" fill="#ffffff"/>
+</g>
+<g class="s2">
+  <circle cx="120" cy="80"  r="1.5" fill="#ffffff"/>
+  <circle cx="430" cy="30"  r="1"   fill="#A78BFA"/>
+  <circle cx="750" cy="65"  r="1.5" fill="#C4B5FD"/>
+  <circle cx="1050" cy="90" r="1"   fill="#ffffff"/>
+  <circle cx="1380" cy="50" r="1.5" fill="#A78BFA"/>
+</g>
+<g class="s3">
+  <circle cx="200" cy="45"  r="2"   fill="#ffffff"/>
+  <circle cx="520" cy="75"  r="1"   fill="#C4B5FD"/>
+  <circle cx="840" cy="30"  r="1.5" fill="#ffffff"/>
+  <circle cx="1130" cy="60" r="2"   fill="#A78BFA"/>
+  <circle cx="1420" cy="85" r="1"   fill="#C4B5FD"/>
+</g>
+<g class="s4">
+  <circle cx="70"  cy="120" r="1"   fill="#A78BFA"/>
+  <circle cx="380" cy="100" r="1.5" fill="#ffffff"/>
+  <circle cx="600" cy="130" r="1"   fill="#C4B5FD"/>
+  <circle cx="880" cy="95"  r="1.5" fill="#ffffff"/>
+  <circle cx="1200" cy="115" r="1"  fill="#A78BFA"/>
+</g>
+<g class="s5">
+  <circle cx="160" cy="150" r="1.5" fill="#C4B5FD"/>
+  <circle cx="460" cy="140" r="1"   fill="#ffffff"/>
+  <circle cx="720" cy="160" r="1.5" fill="#A78BFA"/>
+  <circle cx="1000" cy="145" r="1"  fill="#C4B5FD"/>
+  <circle cx="1350" cy="155" r="1.5" fill="#ffffff"/>
+</g>
+
+<!-- ── PLANET (orbiting moon) ── -->
+<circle cx="1200" cy="110" r="30" fill="#1E0A4E" stroke="#5B21B6" stroke-width="2"/>
+<circle cx="1200" cy="110" r="22" fill="#2D1B69"/>
+<!-- rings -->
+<ellipse cx="1200" cy="110" rx="48" ry="10" fill="none" stroke="#7C3AED" stroke-width="2" opacity="0.6"/>
+<!-- orbiting moon -->
+<g class="planet">
+  <circle cx="1200" cy="110" r="7" fill="#A78BFA"/>
+</g>
+
+<!-- ── COMET (streaking across) ── -->
+<g class="comet">
+  <line x1="0" y1="0" x2="80" y2="0" stroke="url(#cometGrad)" stroke-width="2.5"/>
+  <circle cx="0" cy="0" r="3" fill="#ffffff"/>
+</g>
+
+<!-- ── LASER BEAMS (fired from rocket origin) ── -->
+<g class="laser1" transform-origin="200px 110px">
+  <line x1="240" y1="108" x2="440" y2="108" stroke="#00FFFF" stroke-width="2.5" opacity="0.9"/>
+  <line x1="240" y1="108" x2="380" y2="108" stroke="#ffffff"  stroke-width="1"   opacity="0.6"/>
+</g>
+<g class="laser2" transform-origin="200px 115px">
+  <line x1="240" y1="114" x2="420" y2="114" stroke="#A78BFA" stroke-width="2"   opacity="0.8"/>
+</g>
+
+<!-- ── EXHAUST PARTICLES ── -->
+<g class="exhaust" transform-origin="200px 110px">
+  <circle cx="195" cy="108" r="4"   fill="#FF6B6B" opacity="0.9"/>
+  <circle cx="182" cy="110" r="3"   fill="#FF8C00" opacity="0.7"/>
+  <circle cx="168" cy="109" r="2.5" fill="#FFD700" opacity="0.5"/>
+  <circle cx="152" cy="111" r="2"   fill="#FF6B6B" opacity="0.3"/>
+  <circle cx="135" cy="110" r="1.5" fill="#FF8C00" opacity="0.2"/>
+</g>
+
+<!-- ── ROCKET BODY (flying group) ── -->
+<g class="rocket" transform-origin="200px 110px">
+
+  <!-- Flame -->
+  <g class="flame" transform-origin="175px 110px">
+    <ellipse cx="174" cy="110" rx="18" ry="7"  fill="#FF4500" opacity="0.95"/>
+    <ellipse cx="170" cy="110" rx="13" ry="5"  fill="#FF8C00" opacity="0.9"/>
+    <ellipse cx="166" cy="110" rx="9"  ry="3"  fill="#FFD700" opacity="0.85"/>
+    <ellipse cx="162" cy="110" rx="6"  ry="2"  fill="#ffffff" opacity="0.6"/>
+  </g>
+
+  <!-- Body -->
+  <ellipse cx="210" cy="110" rx="38" ry="16" fill="#2D1B69"/>
+  <ellipse cx="210" cy="110" rx="36" ry="14" fill="#4C1D95"/>
+  <!-- nose cone -->
+  <path d="M248,110 L275,103 L275,117 Z" fill="#7C3AED"/>
+  <!-- window -->
+  <circle cx="210" cy="110" r="7"  fill="#0D0221"/>
+  <circle cx="210" cy="110" r="5"  fill="#1E0A4E"/>
+  <circle cx="208" cy="108" r="2"  fill="#A78BFA" opacity="0.8"/>
+  <!-- top fin -->
+  <path d="M195,96 L185,80 L215,96 Z" fill="#5B21B6"/>
+  <!-- bottom fin -->
+  <path d="M195,124 L185,140 L215,124 Z" fill="#5B21B6"/>
+  <!-- side detail lines -->
+  <line x1="192" y1="104" x2="240" y2="104" stroke="#7C3AED" stroke-width="1" opacity="0.6"/>
+  <line x1="192" y1="116" x2="240" y2="116" stroke="#7C3AED" stroke-width="1" opacity="0.6"/>
+  <!-- glow halo -->
+  <ellipse cx="210" cy="110" rx="42" ry="20" fill="none" stroke="#A78BFA" stroke-width="1" opacity="0.3"/>
+</g>
+
+<!-- Gradients -->
+<defs>
+  <linearGradient id="cometGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%"   stop-color="#ffffff" stop-opacity="1"/>
+    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+
+</svg>
