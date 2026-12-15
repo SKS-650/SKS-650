@@ -289,11 +289,10 @@ HuggingFace Ecosystem
 
 <!-- ░░░  §8 · SPACE SHOOTER  ░░░ -->
 
-## 🚀 &nbsp;Space Shooter — Contribution Graph
+## 🚀 &nbsp;Space Shooter — Galaga Contribution Graph
 
 <div align="center">
 
-<!-- galaga contribution graph — fighter ship shoots your contribution cells -->
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/galaga-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/galaga-contribution-graph.svg" />
@@ -302,10 +301,29 @@ HuggingFace Ecosystem
 
 </div>
 
-<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave2.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave1.svg" width="100%" />
+
 ---
 
-<!-- ░░░  §9 · MY JOURNEY  ░░░ -->
+<!-- ░░░  §9 · SNAKE  ░░░ -->
+
+## 🐍 &nbsp;Snake Eats Contributions
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/snake-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/snake-contribution-graph.svg" />
+  <img alt="Snake Eats Contributions" src="https://raw.githubusercontent.com/SKS-650/SKS-650/output/snake-contribution-graph-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave2.svg" width="100%" />
+
+---
+
+<!-- ░░░  §10 · MY JOURNEY  ░░░ -->
 
 ## 🗺️ &nbsp;My Journey
 
