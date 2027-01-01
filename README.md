@@ -1,11 +1,6 @@
-﻿<!-- ═══════════════════════════════════════════════════════════════
-     SHYAM KISHOR SAH · GitHub Profile README · 2025
-     Ultra-Premium · Dark Cyber-Violet · Fully Animated
-     ═══════════════════════════════════════════════════════════════ -->
+<!-- GitHub profile for Shyam Kishor Sah -->
 
-<div align="center">
-
-<!-- ░░░  §1 · HERO  ░░░ -->
+<!-- SECTION | Hero -->
 <img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/hero.svg" width="100%" />
 
 <br/>
@@ -49,9 +44,22 @@
 
 ---
 
-<!-- ░░░  §2 · ABOUT ME  ░░░ -->
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26"/> &nbsp;`whoami`
+<div align="center">
+
+<a href="#about-me">About</a> &nbsp;|&nbsp;
+<a href="#current-focus">Current Focus</a> &nbsp;|&nbsp;
+<a href="#tech-arsenal">Tech</a> &nbsp;|&nbsp;
+<a href="#learning-roadmap">Roadmap</a> &nbsp;|&nbsp;
+<a href="#my-journey">Journey</a> &nbsp;|&nbsp;
+<a href="#github-activity">GitHub</a> &nbsp;|&nbsp;
+<a href="#lets-collaborate">Contact</a>
+
+</div>
+
+<!-- SECTION | About Me -->
+
+## About Me
 
 <div align="center">
 
@@ -59,23 +67,7 @@
 <tr>
 <td valign="top" width="50%">
 
-```python
-╔══════════════════════════════════════════╗
-║      SHYAM KISHOR SAH  ·  2025          ║
-╠══════════════════════════════════════════╣
-║  role   → AI/ML Engineer               ║
-║           Full Stack Developer          ║
-║  degree → B.E. Computer Engineering     ║
-║  base   → Nepal  🇳🇵                   ║
-║  web    → shyamkishorsah.com.np        ║
-╠══════════════════════════════════════════╣
-║  now    → YOLOv8 · LLMs · AI Agents   ║
-║  next   → MLOps · Cloud · Research     ║
-║  goal   → AI Research Engineer         ║
-╠══════════════════════════════════════════╣
-║  motto  → Learn → Build → Innovate 🔁 ║
-╚══════════════════════════════════════════╝
-```
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/profile-card.svg" width="100%" alt="Animated profile card with role, education, location, website, current work, goals, and motto" />
 
 </td>
 <td valign="top" width="50%">
@@ -100,9 +92,9 @@
 
 ---
 
-<!-- ░░░  §3 · CURRENTLY HACKING ON  ░░░ -->
+<!-- SECTION | Current Focus -->
 
-## 🔥 &nbsp;Currently Hacking On
+## Current Focus
 
 <div align="center">
 
@@ -159,9 +151,9 @@ HuggingFace Ecosystem
 
 ---
 
-<!-- ░░░  §4 · TECH ARSENAL  ░░░ -->
+<!-- SECTION | Tech Arsenal -->
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="26"/> &nbsp;Tech Arsenal
+## Tech Arsenal
 
 <div align="center">
 
@@ -218,9 +210,9 @@ HuggingFace Ecosystem
 
 ---
 
-<!-- ░░░  §5 · SKILL PROFICIENCY  ░░░ -->
+<!-- SECTION | Skill Proficiency -->
 
-## 🎯 &nbsp;Skill Proficiency
+### Skill Proficiency
 
 <div align="center">
 
@@ -243,129 +235,9 @@ HuggingFace Ecosystem
 
 ---
 
-<!-- ░░░  §6 · GITHUB ANALYTICS  ░░░ -->
+<!-- SECTION | Domains of Expertise -->
 
-## 📊 &nbsp;GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=SKS-650&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&icon_color=7C3AED&text_color=CDD9E5&ring_color=7C3AED&count_private=true&include_all_commits=true" />
-&nbsp;
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SKS-650&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&text_color=CDD9E5&langs_count=8" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=SKS-650&theme=tokyonight-duo&hide_border=true&background=0D0221&ring=A78BFA&fire=FF6B6B&currStreakLabel=A78BFA&sideLabels=CDD9E5&dates=8B92A5&border_radius=10" width="680" />
-
-</div>
-
-<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave6.svg" width="100%" />
-
----
-
-<!-- ░░░  §7 · CONTRIBUTION ACTIVITY  ░░░ -->
-
-## 📈 &nbsp;Contribution Activity
-
-<div align="center">
-
-<img src="https://github.pumbas.net/api/contributions/SKS-650?background=%230D0221&border=%237C3AED&area=%232D1B69&line=%23A78BFA&point=%23FFFFFF&area_opacity=0.4" alt="Contribution Graph" width="100%" />
-
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SKS-650&theme=tokyonight" width="100%" />
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SKS-650&theme=tokyonight" height="165" />&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SKS-650&theme=tokyonight" height="165" />&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SKS-650&theme=tokyonight&utcOffset=5.75" height="165" />
-
-</div>
-
-<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave7.svg" width="100%" />
-
----
-
-<!-- ░░░  §8 · SPACE SHOOTER  ░░░ -->
-
-## 🚀 &nbsp;Space Shooter — Galaga Contribution Graph
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/galaga-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/galaga-contribution-graph.svg" />
-  <img alt="Galaga Space Shooter Contribution Graph" src="https://raw.githubusercontent.com/SKS-650/SKS-650/output/galaga-contribution-graph-dark.svg" width="100%" />
-</picture>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave1.svg" width="100%" />
-
----
-
-<!-- ░░░  §9 · SNAKE  ░░░ -->
-
-## 🐍 &nbsp;Snake Eats Contributions
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/snake-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/snake-contribution-graph.svg" />
-  <img alt="Snake Eats Contributions" src="https://raw.githubusercontent.com/SKS-650/SKS-650/output/snake-contribution-graph-dark.svg" width="100%" />
-</picture>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave2.svg" width="100%" />
-
----
-
-<!-- ░░░  §10 · MY JOURNEY  ░░░ -->
-
-## 🗺️ &nbsp;My Journey
-
-<div align="center">
-
-| Year | Milestone |
-|:---:|:---|
-| **2021** | 🏫 Completed **SEE** (Secondary Education Examination) |
-| **2021** | 📚 Started **+2 Science** — NEB (Physics, Chemistry, Maths) |
-| **2021** | 💡 First exposure to computers and programming basics |
-| **2022** | 🖥️ Deepened interest in computers and technology |
-| **2022** | 📐 Strong foundation in Maths and Science |
-| **2022** | 🔍 Engineering entrance examination preparation begins |
-| **2023** | 🎓 Completed **+2 Science** — NEB Board Examination |
-| **2023** | 🏆 Cracked Engineering Entrance Exam successfully |
-| **2023** | 🚀 Started **B.E. Computer Engineering (CSE)** |
-| **2023** | 💻 First programs in C — learned DSA fundamentals |
-| **2023** | 🐍 Discovered Python — fell in love instantly |
-| **2024** | 🌐 Built first websites — HTML · CSS · Bootstrap · JavaScript |
-| **2024** | ⚙️ Learned Django and Node.js backend development |
-| **2024** | 🤖 Deep dived into AI — TensorFlow · PyTorch · Keras |
-| **2024** | 👁️ Explored Computer Vision — OpenCV · CNNs · Detection |
-| **2024** | 📊 Mastered Data Science — NumPy · Pandas · Matplotlib |
-| **2024** | 🐙 Started open-source contributions on GitHub |
-| **2024** | 🌍 Launched portfolio — shyamkishorsah.com.np |
-| **2025** | 🔭 YOLOv8 object detection and real-time CV projects |
-| **2025** | 🧬 Exploring LLMs · HuggingFace · Transformers |
-| **2025** | ☁️ Learning Docker · AWS · CI/CD · MLOps |
-| **2025** | 🤝 Building AI Agents with LangChain and RAG pipelines |
-| **2025** | 📡 Full Stack AI-powered web applications |
-| **2025** | 🔬 Pursuing AI Research Engineer path |
-| **2025 →** | ✨ **B.E. CSE ongoing — building and learning every day** |
-
-</div>
-
-<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave3.svg" width="100%" />
-
----
-
-<!-- ░░░  §10 · DOMAINS  ░░░ -->
-
-## 🚀 &nbsp;Domains of Expertise
+### Domains of Expertise
 
 <div align="center">
 
@@ -422,9 +294,9 @@ HuggingFace Ecosystem
 
 ---
 
-<!-- ░░░  §11 · ROADMAP  ░░░ -->
+<!-- SECTION | Learning Roadmap -->
 
-## 🎯 &nbsp;Current Focus & Roadmap
+## Learning Roadmap
 
 <div align="center">
 
@@ -442,9 +314,49 @@ HuggingFace Ecosystem
 
 ---
 
-<!-- ░░░  §12 · DEVELOPER MINDSET  ░░░ -->
+<!-- SECTION | My Journey -->
 
-## 💡 &nbsp;Developer Mindset
+## My Journey
+
+<div align="center">
+
+| Year | Milestone |
+|:---:|:---|
+| **2021** | 🏫 Completed **SEE** (Secondary Education Examination) |
+| **2021** | 📚 Started **+2 Science** — NEB (Physics, Chemistry, Maths) |
+| **2021** | 💡 First exposure to computers and programming basics |
+| **2022** | 🖥️ Deepened interest in computers and technology |
+| **2022** | 📐 Strong foundation in Maths and Science |
+| **2022** | 🔍 Engineering entrance examination preparation begins |
+| **2023** | 🎓 Completed **+2 Science** — NEB Board Examination |
+| **2023** | 🏆 Cracked Engineering Entrance Exam successfully |
+| **2023** | 🚀 Started **B.E. Computer Engineering (CSE)** |
+| **2023** | 💻 First programs in C — learned DSA fundamentals |
+| **2023** | 🐍 Discovered Python — fell in love instantly |
+| **2024** | 🌐 Built first websites — HTML · CSS · Bootstrap · JavaScript |
+| **2024** | ⚙️ Learned Django and Node.js backend development |
+| **2024** | 🤖 Deep dived into AI — TensorFlow · PyTorch · Keras |
+| **2024** | 👁️ Explored Computer Vision — OpenCV · CNNs · Detection |
+| **2024** | 📊 Mastered Data Science — NumPy · Pandas · Matplotlib |
+| **2024** | 🐙 Started open-source contributions on GitHub |
+| **2024** | 🌍 Launched portfolio — shyamkishorsah.com.np |
+| **2025** | 🔭 YOLOv8 object detection and real-time CV projects |
+| **2025** | 🧬 Exploring LLMs · HuggingFace · Transformers |
+| **2025** | ☁️ Learning Docker · AWS · CI/CD · MLOps |
+| **2025** | 🤝 Building AI Agents with LangChain and RAG pipelines |
+| **2025** | 📡 Full Stack AI-powered web applications |
+| **2025** | 🔬 Pursuing AI Research Engineer path |
+| **2025 →** | ✨ **B.E. CSE ongoing — building and learning every day** |
+
+</div>
+
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave3.svg" width="100%" />
+
+---
+
+<!-- SECTION | Developer Mindset -->
+
+### Developer Mindset
 
 <div align="center">
 
@@ -489,9 +401,9 @@ me.daily_loop()
 
 ---
 
-<!-- ░░░  §13 · QUICK FACTS  ░░░ -->
+<!-- SECTION | Quick Facts -->
 
-## ⚡ &nbsp;Quick Facts
+### Quick Facts
 
 <div align="center">
 
@@ -528,9 +440,89 @@ me.daily_loop()
 
 ---
 
-<!-- ░░░  §14 · LET'S COLLABORATE  ░░░ -->
+<!-- SECTION | GitHub Activity -->
 
-## 🤝 &nbsp;Let's Collaborate
+## GitHub Activity
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=SKS-650&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&icon_color=7C3AED&text_color=CDD9E5&ring_color=7C3AED&count_private=true&include_all_commits=true" />
+&nbsp;
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SKS-650&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&text_color=CDD9E5&langs_count=8" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=SKS-650&theme=tokyonight-duo&hide_border=true&background=0D0221&ring=A78BFA&fire=FF6B6B&currStreakLabel=A78BFA&sideLabels=CDD9E5&dates=8B92A5&border_radius=10" width="680" />
+
+</div>
+
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave6.svg" width="100%" />
+
+---
+
+<!-- SECTION | Contribution Activity -->
+
+### Contribution Activity
+
+<div align="center">
+
+<img src="https://github.pumbas.net/api/contributions/SKS-650?background=%230D0221&border=%237C3AED&area=%232D1B69&line=%23A78BFA&point=%23FFFFFF&area_opacity=0.4" alt="Contribution Graph" width="100%" />
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SKS-650&theme=tokyonight" width="100%" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SKS-650&theme=tokyonight" height="165" />&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SKS-650&theme=tokyonight" height="165" />&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SKS-650&theme=tokyonight&utcOffset=5.75" height="165" />
+
+</div>
+
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave7.svg" width="100%" />
+
+---
+
+<!-- SECTION | Space Shooter Arcade -->
+
+### Space Shooter Arcade
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/galaga-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/galaga-contribution-graph.svg" />
+  <img alt="Galaga Space Shooter Contribution Graph" src="https://raw.githubusercontent.com/SKS-650/SKS-650/output/galaga-contribution-graph-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave1.svg" width="100%" />
+
+---
+
+<!-- SECTION | Snake Arcade -->
+
+### Snake Arcade
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/snake-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SKS-650/SKS-650/output/snake-contribution-graph.svg" />
+  <img alt="Snake Eats Contributions" src="https://raw.githubusercontent.com/SKS-650/SKS-650/output/snake-contribution-graph-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave2.svg" width="100%" />
+
+---
+
+<!-- SECTION | Let's Collaborate -->
+
+## Let's Collaborate
 
 <div align="center">
 
@@ -571,13 +563,13 @@ me.daily_loop()
 
 ---
 
-<!-- ░░░  §15 · FOOTER  ░░░ -->
+<!-- SECTION | Build the Future Together -->
 
 <div align="center">
 
 <br/>
 
-### ✨ &nbsp;Let's Build the Future Together
+## Build the Future Together
 
 <a href="https://github.com/SKS-650"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0221" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/shyam-kishor-sah-614605356/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0221" /></a>&nbsp;
