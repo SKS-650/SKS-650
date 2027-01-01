@@ -97,18 +97,14 @@
     <rect class="scan" x="132" y="74" width="1176" height="238" fill="url(#scan)"/>
   </g>
 
-  <rect x="173" y="94" width="202" height="27" rx="13.5" fill="#171827" stroke="#8B5CF6" stroke-opacity=".42"/>
-  <circle cx="190" cy="107.5" r="4" fill="#34D399"/>
-  <text x="203" y="112" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#C4B5FD">SKS-650  /  PROFILE</text>
-  <text x="1266" y="112" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" letter-spacing="1.6" fill="#9CA3AF">NEPAL  /  UTC+5:45</text>
 
   <circle class="spark" cx="96" cy="126" r="2.5" fill="#C4B5FD"/>
   <circle class="spark s2" cx="1340" cy="142" r="3" fill="#7DD3FC"/>
   <circle class="spark s3" cx="83" cy="250" r="2" fill="#FBBF24"/>
   <circle class="spark s4" cx="1355" cy="244" r="2.5" fill="#C4B5FD"/>
 
-  <text class="title" x="720" y="181" text-anchor="middle" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="86" font-weight="750" letter-spacing="1" fill="url(#name)" filter="url(#softGlow)">Shyam Kishor Sah</text>
-  <line x1="338" y1="225" x2="1102" y2="225" stroke="url(#accent)" stroke-opacity=".48"/>
+  <text class="title" x="720" y="181" text-anchor="middle" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="800" letter-spacing="1.5" fill="url(#name)" filter="url(#softGlow)">Shyam Kishor Sah</text>
+  <line x1="270" y1="225" x2="1170" y2="225" stroke="url(#accent)" stroke-opacity=".62"/>
   <text x="720" y="257" text-anchor="middle" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="4" fill="#DDD6FE">AI/ML ENGINEER  /  FULL STACK DEVELOPER  /  NEPAL</text>
 
   <rect x="568" y="281" width="304" height="38" rx="19" fill="#151521" stroke="#A78BFA" stroke-opacity=".55"/>
