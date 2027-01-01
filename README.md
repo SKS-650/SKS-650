@@ -47,13 +47,21 @@
 
 <div align="center">
 
-<a href="#about-me">About</a> &nbsp;|&nbsp;
-<a href="#current-focus">Current Focus</a> &nbsp;|&nbsp;
-<a href="#tech-arsenal">Tech</a> &nbsp;|&nbsp;
-<a href="#learning-roadmap">Roadmap</a> &nbsp;|&nbsp;
-<a href="#my-journey">Journey</a> &nbsp;|&nbsp;
-<a href="#github-activity">GitHub</a> &nbsp;|&nbsp;
-<a href="#lets-collaborate">Contact</a>
+<strong>EXPLORE THE PROFILE</strong><br />
+<a href="#about-me">About</a> &nbsp;&middot;&nbsp;
+<a href="#current-focus">Current focus</a> &nbsp;&middot;&nbsp;
+<a href="#tech-arsenal">Tech</a> &nbsp;&middot;&nbsp;
+<a href="#skill-proficiency">Skills</a> &nbsp;&middot;&nbsp;
+<a href="#domains-of-expertise">Domains</a> &nbsp;&middot;&nbsp;
+<a href="#learning-roadmap">Roadmap</a><br />
+<a href="#my-journey">Journey</a> &nbsp;&middot;&nbsp;
+<a href="#developer-mindset">Mindset</a> &nbsp;&middot;&nbsp;
+<a href="#quick-facts">Quick facts</a> &nbsp;&middot;&nbsp;
+<a href="#github-activity">GitHub activity</a><br />
+<a href="#contribution-activity">Contributions</a> &nbsp;&middot;&nbsp;
+<a href="#space-shooter-arcade">Space shooter</a> &nbsp;&middot;&nbsp;
+<a href="#snake-arcade">Snake</a> &nbsp;&middot;&nbsp;
+<a href="#lets-collaborate">Collaborate</a>
 
 </div>
 
@@ -212,7 +220,7 @@ HuggingFace Ecosystem
 
 <!-- SECTION | Skill Proficiency -->
 
-### Skill Proficiency
+## Skill Proficiency
 
 <div align="center">
 
@@ -237,7 +245,7 @@ HuggingFace Ecosystem
 
 <!-- SECTION | Domains of Expertise -->
 
-### Domains of Expertise
+## Domains of Expertise
 
 <div align="center">
 
@@ -356,9 +364,16 @@ HuggingFace Ecosystem
 
 <!-- SECTION | Developer Mindset -->
 
-### Developer Mindset
+## Developer Mindset
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/mindset.svg" width="100%" alt="Animated developer mindset panel showing the daily learning and building loop, skill areas, mission, and guiding quote" />
+
+</div>
+
+<details>
+<summary>Open the Python version</summary>
 
 ```python
 #!/usr/bin/env python3
@@ -395,7 +410,7 @@ me = Developer()
 me.daily_loop()
 ```
 
-</div>
+</details>
 
 <img src="https://raw.githubusercontent.com/SKS-650/SKS-650/main/assets/wave4.svg" width="100%" />
 
@@ -403,7 +418,7 @@ me.daily_loop()
 
 <!-- SECTION | Quick Facts -->
 
-### Quick Facts
+## Quick Facts
 
 <div align="center">
 
@@ -462,7 +477,7 @@ me.daily_loop()
 
 <!-- SECTION | Contribution Activity -->
 
-### Contribution Activity
+## Contribution Activity
 
 <div align="center">
 
@@ -486,7 +501,7 @@ me.daily_loop()
 
 <!-- SECTION | Space Shooter Arcade -->
 
-### Space Shooter Arcade
+## Space Shooter Arcade
 
 <div align="center">
 
@@ -504,7 +519,7 @@ me.daily_loop()
 
 <!-- SECTION | Snake Arcade -->
 
-### Snake Arcade
+## Snake Arcade
 
 <div align="center">
 

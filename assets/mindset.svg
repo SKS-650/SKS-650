@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="title desc">
+  <title id="title">Developer mindset - Shyam Kishor Sah</title>
+  <desc id="desc">Turning research into real-world impact through a daily loop of reading, coding, learning from failure, improving, and sharing. Includes AI, web, vision, and cloud skills.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111722"/>
+      <stop offset="52%" stop-color="#10131D"/>
+      <stop offset="100%" stop-color="#1B1430"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="48%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity=".16"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip">
+      <rect x="12" y="12" width="1176" height="736" rx="24"/>
+    </clipPath>
+    <style>
+      text { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+      .frame { stroke-dasharray: 18 12 5 12; animation: frame 12s linear infinite; }
+      .scan { animation: scan 10s ease-in-out infinite; }
+      .node { animation: pulse 2.5s ease-in-out infinite; }
+      .node.n2 { animation-delay: .5s; }
+      .node.n3 { animation-delay: 1s; }
+      .node.n4 { animation-delay: 1.5s; }
+      .node.n5 { animation-delay: 2s; }
+      .cursor { animation: blink 1s steps(2, start) infinite; }
+      .light { transform-box: fill-box; transform-origin: center; animation: float 8s ease-in-out infinite; }
+      @keyframes frame { to { stroke-dashoffset: -480; } }
+      @keyframes scan { 0% { transform: translateY(-40px); opacity: 0; } 15% { opacity: .65; } 78% { opacity: .4; } 100% { transform: translateY(800px); opacity: 0; } }
+      @keyframes pulse { 0%,100% { opacity: .45; r: 5px; } 50% { opacity: 1; r: 8px; } }
+      @keyframes blink { to { opacity: 0; } }
+      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+      .muted { fill: #9AA6B7; }
+      .white { fill: #F3F6FA; }
+      .cyan { fill: #7DD3FC; }
+      .violet { fill: #C4B5FD; }
+      .orange { fill: #FDBA74; }
+      .panel { fill: #0C1119; fill-opacity: .76; stroke: #748095; stroke-opacity: .28; }
+      .small { font-size: 16px; }
+      .body { font-size: 19px; }
+    </style>
+  </defs>
+
+  <rect x="8" y="8" width="1184" height="744" rx="28" fill="url(#bg)"/>
+  <rect class="frame" x="10" y="10" width="1180" height="740" rx="26" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <g clip-path="url(#clip)">
+    <circle class="light" cx="1110" cy="115" r="110" fill="#7C3AED" fill-opacity=".1" filter="url(#glow)"/>
+    <rect class="scan" x="14" y="-30" width="1172" height="85" fill="url(#beam)"/>
+  </g>
+
+  <circle cx="48" cy="47" r="5" fill="#38BDF8"/>
+  <circle cx="67" cy="47" r="5" fill="#A78BFA"/>
+  <circle cx="86" cy="47" r="5" fill="#F59E0B"/>
+  <text x="112" y="53" font-size="17" letter-spacing="2" class="muted">DEVELOPER MINDSET / DAILY LOOP</text>
+  <text x="55" y="116" font-size="32" font-weight="700" class="white">Turning research into real-world impact</text>
+  <text x="57" y="151" font-size="16" letter-spacing="1.2" class="cyan">SHYAM KISHOR SAH  /  AI ENGINEER &amp; FULL STACK DEVELOPER  /  NEPAL</text>
+
+  <rect class="panel" x="42" y="184" width="690" height="415" rx="18"/>
+  <rect class="panel" x="758" y="184" width="400" height="415" rx="18"/>
+  <text x="72" y="224" font-size="16" letter-spacing="2" class="violet">THE DAILY LOOP</text>
+  <text x="790" y="224" font-size="16" letter-spacing="2" class="violet">SKILL AREAS</text>
+
+  <path d="M84 265V535" fill="none" stroke="#344054" stroke-width="3"/>
+  <path d="M84 265V535" fill="none" stroke="url(#edge)" stroke-width="2" stroke-dasharray="14 18" class="frame"/>
+  <circle class="node" cx="84" cy="270" r="6" fill="#38BDF8" filter="url(#glow)"/>
+  <circle class="node n2" cx="84" cy="334" r="6" fill="#8B5CF6" filter="url(#glow)"/>
+  <circle class="node n3" cx="84" cy="398" r="6" fill="#F59E0B" filter="url(#glow)"/>
+  <circle class="node n4" cx="84" cy="462" r="6" fill="#38BDF8" filter="url(#glow)"/>
+  <circle class="node n5" cx="84" cy="526" r="6" fill="#A78BFA" filter="url(#glow)"/>
+
+  <text x="116" y="276" font-size="19" font-weight="700" class="cyan">01  READ PAPERS</text>
+  <text x="390" y="276" class="body muted">Stay at the frontier</text>
+  <text x="116" y="340" font-size="19" font-weight="700" class="violet">02  WRITE CODE</text>
+  <text x="390" y="340" class="body muted">Build real things</text>
+  <text x="116" y="404" font-size="19" font-weight="700" class="orange">03  BREAK THINGS</text>
+  <text x="390" y="404" class="body muted">Fail fast and learn</text>
+  <text x="116" y="468" font-size="19" font-weight="700" class="cyan">04  FIX AND IMPROVE</text>
+  <text x="390" y="468" class="body muted">Iterate relentlessly</text>
+  <text x="116" y="532" font-size="19" font-weight="700" class="violet">05  SHARE WITH WORLD</text>
+  <text x="390" y="532" class="body muted">Give back</text>
+
+  <text x="790" y="275" font-size="17" font-weight="700" class="cyan">AI / ML</text>
+  <text x="790" y="301" class="small white">PyTorch / TensorFlow / YOLOv8</text>
+  <line x1="790" y1="317" x2="1126" y2="317" stroke="#536075" stroke-opacity=".45"/>
+  <text x="790" y="349" font-size="17" font-weight="700" class="violet">WEB</text>
+  <text x="790" y="375" class="small white">Django / React / Node / FastAPI</text>
+  <line x1="790" y1="391" x2="1126" y2="391" stroke="#536075" stroke-opacity=".45"/>
+  <text x="790" y="423" font-size="17" font-weight="700" class="orange">VISION</text>
+  <text x="790" y="449" class="small white">OpenCV / CNNs / Detection</text>
+  <line x1="790" y1="465" x2="1126" y2="465" stroke="#536075" stroke-opacity=".45"/>
+  <text x="790" y="497" font-size="17" font-weight="700" class="cyan">CLOUD</text>
+  <text x="790" y="523" class="small white">Docker / AWS / MLOps / CI/CD</text>
+  <text x="790" y="566" font-size="14" class="muted">Read  |  Build  |  Improve  |  Share</text>
+
+  <rect x="42" y="622" width="1116" height="82" rx="16" fill="#171B27" stroke="#8B5CF6" stroke-opacity=".38"/>
+  <text x="70" y="656" class="small muted">GUIDING PRINCIPLE</text>
+  <text x="70" y="684" font-size="19" class="white">"The best way to predict the future is to invent it." - Alan Kay</text>
+  <text x="923" y="656" class="small orange">LEARN -&gt; BUILD</text>
+  <text x="923" y="684" class="small cyan">-&gt; INNOVATE</text>
+  <rect class="cursor" x="1114" y="671" width="12" height="19" rx="2" fill="#7DD3FC"/>
+</svg>
